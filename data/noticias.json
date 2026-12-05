@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "05/12/2026 às 14:59",
+  "atualizado_em": "05/12/2026 às 23:40",
   "total": 80,
   "noticias": [
     {
@@ -219,15 +219,6 @@
       "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Next-Fest-alternatives.jpg?w=300"
     },
     {
-      "titulo": "Mouse: P.I. For Hire DLC Releasing Early 2027",
-      "link": "https://www.gamespot.com/articles/mouse-p-i-for-hire-invincible-trio-dlc/",
-      "resumo": "<p class=\"wp-block-paragraph\">In an un-brie-lievable update, Fumi Games and Playside Studios are releasing DLC for <a href=\"https://www.gamespot.com/games/mouse-pi-for-hire/\">Mouse: P.I. For Hire</a> in February 2027.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Originally released in April 2026, Mouse: P.I",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Thu, 03 Dec 2026 21:48:38 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/MOUSE-P.I.-For-Hire-The-Invincible-Trio-Key-Art-16x9-v1.png?w=300"
-    },
-    {
       "titulo": "New ImageCombineType Modes for EditableImage",
       "link": "https://devforum.roblox.com/t/new-imagecombinetype-modes-for-editableimage/5014489",
       "resumo": "<aside class=\"quote no-group\">\n<blockquote>\n<h3>Key Takeaways</h3>\n<p>EditableImage’s drawing API methods now support new blend modes with the addition of seven additional options to <code>Enum.ImageCombineType.</code> You can also pass in an `Enum.ImageAlphaType` option to these methods to choose w",
@@ -289,6 +280,51 @@
       "categoria": "PlayStation",
       "data": "Thu, 03 Dec 2026 13:00:09 +0000",
       "imagem": ""
+    },
+    {
+      "titulo": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
+      "link": "https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/",
+      "resumo": "<p class=\"wp-block-paragraph\">Several years ago, the GameSpot video team ran a series of <a href=\"https://www.youtube.com/playlist?list=PLpg6WLs8kxGMkipm0vWMhd_0twaoI56G9\" rel=\"noopener\" target=\"_blank\">Red Dead Redemption 2 Dirty Arty videos</a> with one goal in mind: Turning Arthur Morgan into the",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Sat, 05 Dec 2026 19:00:00 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Grand-Theft-Auto-VI_20261121192159.jpg?w=300"
+    },
+    {
+      "titulo": "Estiloso e bom de música: este anime nem estreou e já é o melhor de 2027",
+      "link": "https://br.ign.com/anime/158236/estiloso-e-bom-de-musica-este-anime-nem-estreou-e-ja-e-o-melhor-de-2027",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/2-20261204-143846-0000_dw3u.640.jpg\" vspace=\"5\" width=\"120\" />&#x27;O Cara que Estou a Fim Não é um Cara?!&#x27; estreia em janeiro na Crunchyroll\n<p>O mês de janeiro está prestes à bater a porta, mas, dependendo",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Sat, 05 Dec 2026 16:43:46 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/2-20261204-143846-0000_dw3u.jpg"
+    },
+    {
+      "titulo": "PlayStation 3 completa 20 anos com clássicos disponíveis no PS Plus",
+      "link": "https://br.ign.com/ps3/158227/playstation-3-completa-20-anos-com-classicos-disponiveis-no-ps-plus",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/1-20261204-095631-0000_zfr4.640.jpg\" vspace=\"5\" width=\"120\" />Assinantes dos planos Extra e Deluxe podem jogar versões remasterizadas de The Last of Us, Uncharted e God of War III no PS5\n<p>Lançado há duas década",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Sat, 05 Dec 2026 16:00:27 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/1-20261204-095631-0000_zfr4.jpg"
+    },
+    {
+      "titulo": "Poll: A Question For Zelda: Ocarina Of Time Newbies Who Have Now Finished The Game",
+      "link": "https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game",
+      "resumo": "<p><strong>Did you realise?</strong></p><p>Today marks one month since the <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/legend-of-zelda-ocarina-of-time\">Ocarina</a> remake arrived and took us back in time. Well, some of us, at least. For others, it's been an entirely new adventure. ",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Sat, 05 Dec 2026 16:00:00 GMT",
+      "imagem": "https://images.nintendolife.com/f213a2101791a/large.jpg"
+    },
+    {
+      "titulo": "Marvel's Wolverine chega ao menor preço da web no Mercado Livre e sai por menos de R$ 250",
+      "link": "https://br.ign.com/descontos/158241/marvels-wolverine-chega-ao-menor-preco-da-web-no-mercado-livre-e-sai-por-menos-de-r-250",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_8s42.640.png\" vspace=\"5\" width=\"120\" />\nDesenvolvido pela Insomniac Games, o jogo traz uma aventura solo de ação com combate brutal, garras de adamantiu",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Sat, 05 Dec 2026 15:45:35 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_8s42.png"
     },
     {
       "titulo": "GTA 6 teve queda de desempenho após atualizações? Especialistas descobriram o \"culpado\"",
@@ -507,15 +543,6 @@
       "imagem": ""
     },
     {
-      "titulo": "The Game Awards 2026 contará com performance ao vivo da trilha sonora de GTA 6",
-      "link": "https://br.ign.com/grand-theft-auto-vi/158237/the-game-awards-2026-contara-com-performance-ao-vivo-da-trilha-sonora-de-gta-6",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/news/t/the-game-a/the-game-awards-2026-to-feature-live-musical-set-from-gta-6_yrvw.640.jpg\" vspace=\"5\" width=\"120\" />Evento premiará os melhores games do ano\n<p>Uma apresentação ao vivo da trilha sonora de <a href=\"https://br.ign.c",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 04 Dec 2026 17:54:49 +0000",
-      "imagem": "https://sm.ign.com/ign_br/news/t/the-game-a/the-game-awards-2026-to-feature-live-musical-set-from-gta-6_yrvw.jpg"
-    },
-    {
       "titulo": "Official PlayStation Podcast Episode 554: Hard Mode",
       "link": "https://blog.playstation.com/2026/12/04/official-playstation-podcast-episode-554-hard-mode/",
       "resumo": "Email us at PSPodcast@sony.com! Subscribe via Apple Podcasts, Spotify, or download here Hey, y’all! O’Dell and Kristen are back this week to break down their holiday gaming plans, tackle some of the year&#8217;s biggest games they missed, and explore how gaming difficulty comes in many forms. Also, ",
@@ -523,15 +550,6 @@
       "categoria": "PlayStation",
       "data": "Fri, 04 Dec 2026 17:24:57 +0000",
       "imagem": "https://traffic.libsyn.com/playstation/Episode_554.mp3"
-    },
-    {
-      "titulo": "Robert Downey Jr. detalha sua experiência e preparação para viver Doutor Destino em Vingadores",
-      "link": "https://br.ign.com/avengers-doomsday/158234/robert-downey-jr-detalha-sua-experiencia-e-preparacao-para-viver-doutor-destino-em-vingadores",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/1-20261204-141626-0000_gnp4.640.jpg\" vspace=\"5\" width=\"120\" />O ator contou também sobre Doomstadt e os sets do filme\n<p>Durante a coletiva de imprensa de <a href=\"https://br.ign.com/avengers-doomsday\" target=\"_b",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 04 Dec 2026 17:24:44 +0000",
-      "imagem": "https://sm.ign.com/ign_br/screenshot/default/1-20261204-141626-0000_gnp4.jpg"
     },
     {
       "titulo": "Share of the Week: Jump",
@@ -559,15 +577,6 @@
       "categoria": "Geral",
       "data": "Fri, 04 Dec 2026 16:54:34 +0000",
       "imagem": "https://www.gamespot.com/wp-content/uploads/2026/06/Wolverine_2b5e53.jpg?w=300"
-    },
-    {
-      "titulo": "Jogo VR brasileiro promete narrativas únicas a cada jogada",
-      "link": "https://br.ign.com/games/158232/jogo-vr-brasileiro-promete-narrativas-unicas-a-cada-jogada",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/unnamed-3_32mh.640.png\" vspace=\"5\" width=\"120\" />\nFabula Rasa: Dead Man Talking aposta na improvisação e na interação",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 04 Dec 2026 16:49:01 +0000",
-      "imagem": "https://sm.ign.com/ign_br/screenshot/default/unnamed-3_32mh.png"
     },
     {
       "titulo": "Nintendo Introduces Flexible Payment Options For Switch 2 Purchases (US & Canada)",
@@ -667,15 +676,6 @@
       "categoria": "Geral",
       "data": "Fri, 04 Dec 2026 14:14:40 +0000",
       "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Steam.jpg?w=300"
-    },
-    {
-      "titulo": "Community: It's Time To Rate Your Favourite Switch 1 & 2 Games This Year",
-      "link": "https://www.nintendolife.com/news/2026/12/community-its-time-to-rate-your-favourite-switch-1-and-2-games-this-year",
-      "resumo": "<p><strong>G-O-T-Why? 'Cos I gotta.</strong></p><p>December is upon us and the GOTY cometh.</p><p>The bulk of 2026's video games are now out the door, so it's time to think back on those releases from the early months that couldn't possibly have come out this year...No, that <em>can't</em> be right.",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Fri, 04 Dec 2026 14:00:00 GMT",
-      "imagem": "https://images.nintendolife.com/86c8d41ac9461/large.jpg"
     },
     {
       "titulo": "Double Trouble: How Elta: Defy All Gods Brings Companion Action to Metroidvania",
