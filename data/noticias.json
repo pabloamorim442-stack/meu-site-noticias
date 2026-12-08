@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "08/12/2026 às 09:16",
+  "atualizado_em": "08/12/2026 às 22:53",
   "total": 80,
   "noticias": [
     {
@@ -39,15 +39,6 @@
       "imagem": ""
     },
     {
-      "titulo": "How one ghost sketch became Waltz and Jam, coming to PS5 on December 3",
-      "link": "https://blog.playstation.com/2026/12/02/how-one-ghost-sketch-became-waltz-and-jam-coming-to-ps5-on-december-3/",
-      "resumo": "Hello, PlayStation players! I’m Hyojoeng Lee, working as the Art Director, at Flyway Games, a studio in Seoul, South Korea. Waltz and Jam arrives on PS5 on December 3, and before you head in, we want to open our sketchbook that contains the background story of Waltz and Jam development. Quick setup:",
-      "fonte": "PlayStation Blog",
-      "categoria": "PlayStation",
-      "data": "Wed, 02 Dec 2026 18:00:05 +0000",
-      "imagem": ""
-    },
-    {
       "titulo": "Release Notes for 745",
       "link": "https://devforum.roblox.com/t/release-notes-for-745/4960754",
       "resumo": "<p>Howdy! I hope you all are having a great day. Here are the release notes:</p>\n<ul>\n<li>Version 745: <a href=\"https://create.roblox.com/docs/release-notes/release-notes-745\">Introduced in version 745</a></li>\n<li>Weekly update: <a href=\"https://create.roblox.com/docs/updates/2026-10-26\">Week of Oc",
@@ -84,13 +75,364 @@
       "imagem": ""
     },
     {
-      "titulo": "Novidade no Steam: novo rei dos RPGs de ação ascende ao trono esta semana",
-      "link": "https://br.ign.com/steam/158259/novidade-no-steam-novo-rei-dos-rpgs-de-acao-ascende-ao-trono-esta-semana",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/imagem_smf1.640.jpg\" vspace=\"5\" width=\"120\" />Confira este e os outros lançamentos da semana na plataforma da Valve\nUm jogo completo e grandioso do gênero RPG de ação e vários lançamentos recentes para PC: aprese",
+      "titulo": "São Paulo ganha a primeira plataforma pública de games do Brasil",
+      "link": "https://br.ign.com/games/158311/sao-paulo-ganha-a-primeira-plataforma-publica-de-games-do-brasil",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/op-20261208-190315-0000_kqgg.640.png\" vspace=\"5\" width=\"120\" />​Anunciada durante a CCXP 26, a Spcine Gamer permitirá jogar demos de estúdios paulistanos gratuitamente direto pelo navegador; edital para seleciona",
       "fonte": "IGN Brasil",
       "categoria": "Geral",
-      "data": "Tue, 08 Dec 2026 09:01:36 +0000",
-      "imagem": "https://sm.ign.com/ign_br/screenshot/default/imagem_smf1.jpg"
+      "data": "Tue, 08 Dec 2026 22:03:21 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/op-20261208-190315-0000_kqgg.png"
+    },
+    {
+      "titulo": "Nintendo Misses Out On BAFTA 2027 Best Game Longlist",
+      "link": "https://www.nintendolife.com/news/2026/12/nintendo-misses-out-on-bafta-2027-best-game-longlist",
+      "resumo": "<p><strong>Ocarina of Time, Pokopia, and Nintendo Switch Sports Resort get noms elsewhere.</strong></p><p>BAFTA has announced the <a class=\"external\" href=\"https://www.bafta.org/media-centre/press-releases/2027-games-awards-longlist/\">2027 BAFTA Game Awards longlist</a>, but there's a small surprise",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Tue, 08 Dec 2026 22:00:00 GMT",
+      "imagem": "https://images.nintendolife.com/6c2c815629dbc/large.jpg"
+    },
+    {
+      "titulo": "[Studio Beta] High-Fidelity Motion: Leveling Up Roblox Character Movement",
+      "link": "https://devforum.roblox.com/t/studio-beta-high-fidelity-motion-leveling-up-roblox-character-movement/5023799",
+      "resumo": "<aside class=\"quote no-group\">\n<blockquote>\n<h3>Key Takeaways</h3>\n<p>High-Fidelity Motion is now in Studio Beta. This opt-in system gives characters grounded, natural movement and is built with Motion Matching, Root Motion, and more than 150 new animations.</p>\n<p>Enable the CCL beta, then go to <s",
+      "fonte": "Roblox - Anúncios",
+      "categoria": "Roblox",
+      "data": "Tue, 08 Dec 2026 21:45:04 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "[Studio Beta] Draft Status: Keep Building With Fewer Interruptions",
+      "link": "https://devforum.roblox.com/t/studio-beta-draft-status-keep-building-with-fewer-interruptions/5023769",
+      "resumo": "<blockquote>\n<h3>Key Takeaways</h3>\n<p>Draft status is now in beta for assets you upload in Studio. You get feedback on every upload, and when our systems detect a potential minor violation, your team will get a warning so you can fix it rather than stopping your work. You control when your assets g",
+      "fonte": "Roblox - Anúncios",
+      "categoria": "Roblox",
+      "data": "Tue, 08 Dec 2026 21:20:12 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "South Of Midnight TV Show Announced, Obamas Producing Via Higher Ground",
+      "link": "https://www.gamespot.com/articles/south-of-midnight-tv-show-announced-obamas-producing-via-higher-ground/",
+      "resumo": "<p class=\"wp-block-paragraph\">Compulsion Games has announced that its well-regarded action-adventure game South of Midnight has secured a transmedia deal for a TV version of the game. </p>\n\n\n\n<p class=\"wp-block-paragraph\">The Canadian studio <a href=\"https://x.com/CompulsionGames/status/213033827245",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Tue, 08 Dec 2026 21:01:55 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/South.jpg?w=300"
+    },
+    {
+      "titulo": "Dyson Spheres and Magnetism in The Planet Crafter: Magnetaris DLC – Out Today",
+      "link": "https://news.xbox.com/en-us/2026/12/08/dyson-spheres-and-magnetism-in-the-planet-crafter-magnetaris/",
+      "resumo": "<p>Build a Dyson Sphere to Tame a Magnetic Planet A New Planet for Terraformers Magnetaris is the first planet where the atmosphere isn&#8217;t a terraformer&#8217;s biggest problem. The planet&#8217;s magnetic field is. In The Planet Crafter, you always start on a barren rock and turn it into a thr",
+      "fonte": "Xbox Wire",
+      "categoria": "Xbox",
+      "data": "Tue, 08 Dec 2026 21:00:00 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Warframe’s Rebb Ford Talks Surviving Live-Service Challenges Without “Turning Into A Piece Of Shit”",
+      "link": "https://www.gamespot.com/articles/warframes-rebb-ford-talks-surviving-live-service-challenges-without-turning-into-a-piece-of-shit/",
+      "resumo": "<p class=\"wp-block-paragraph\">These days, live-service titles rarely die of old age. Instead, they burn out--oftentimes in a blaze of crunch, overly-optimistic roadmaps, and severed community trust. Yet nearly 14 years after Warframe first arrived onto PC as a scrappy, free-to-play \"Hail Mary\" from ",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Tue, 08 Dec 2026 20:54:22 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/warframenew-Large.jpeg?w=300"
+    },
+    {
+      "titulo": "First Trailer For Fallout Reality Show Has 30 People Competing To Win $1 Million",
+      "link": "https://www.gamespot.com/articles/first-trailer-for-fallout-reality-show-has-30-people-competing-to-win-1-million/",
+      "resumo": "<p class=\"wp-block-paragraph\">Prime Video has released the first trailer for Fallout Shelter: The Experiment, an upcoming reality competition series where 30 people take part in various post-apocalyptic drills until one person remains. That person will win $1 million.</p>\n\n\n\n<p class=\"wp-block-parag",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Tue, 08 Dec 2026 20:26:43 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/fallout.png?w=300"
+    },
+    {
+      "titulo": "Phasmophobia Launches 42 Edgefield Road Rework, Customizations and More",
+      "link": "https://news.xbox.com/en-us/2026/12/08/phasmophobia-launches-42-edgefield-road-rework/",
+      "resumo": "<p>Over the last six years, Phasmophobia has grown into an experience shared by millions of Ghost Hunters around the world. At Kinetic Games, we&#8217;ve always wanted it to be a game that brings people together; whether that&#8217;s working out the Ghost type, sharing the tension of a Hunt or tryin",
+      "fonte": "Xbox Wire",
+      "categoria": "Xbox",
+      "data": "Tue, 08 Dec 2026 20:00:00 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Cairn Is Coming to XBOX – Learn More About This Unique, Beautiful ‘Survival-Climber’ Adventure",
+      "link": "https://news.xbox.com/en-us/2026/12/08/cairn-is-coming-to-xbox-beautiful-survival-climber-adventure/",
+      "resumo": "<p>If you haven’t played The Game Bakers’ Cairn, I can guarantee you’ve never played anything quite like it – which is why I’m so happy to say it will be coming to XBOX Series X&#124;S and XBOX on PC in Spring 2027. Cairn has already become a game of the year contender following its release [&#8230;",
+      "fonte": "Xbox Wire",
+      "categoria": "Xbox",
+      "data": "Tue, 08 Dec 2026 20:00:00 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Payday: Aces High brings action-filled heists to PS VR2 in 2027",
+      "link": "https://blog.playstation.com/2026/12/08/payday-aces-high-brings-action-filled-heists-to-ps-vr2-in-2027/",
+      "resumo": "Hey there PS VR2 players, we are happy to announce that our hit VR title Payday: Aces High is coming to PS VR2 in early 2027! In this solo and co-op game, you get to put on the mask as one of the elite heisters called The Aces. With bleeding-edge tech, black-market toys and weapons [&#8230;]",
+      "fonte": "PlayStation Blog",
+      "categoria": "PlayStation",
+      "data": "Tue, 08 Dec 2026 19:54:06 +0000",
+      "imagem": "https://blog.playstation.com/uploads/2048/12/89d5c0186a9e5b1db04d4304db324e853ca967b1.mp4"
+    },
+    {
+      "titulo": "Star Wars Is Magic: The Gathering’s Next Universes Beyond Expansion",
+      "link": "https://www.gamespot.com/articles/star-wars-is-magic-the-gatherings-next-universes-beyond-expansion/",
+      "resumo": "<p class=\"wp-block-paragraph\">After a year with seven new expansions to Magic: The Gathering's card pool, players are now turning their attention to 2027. Four of the six planned expansions had been revealed, but today Wizards of the Coast has announced a fifth: Star Wars is coming to MTG next year.",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Tue, 08 Dec 2026 19:33:02 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/mtg-star-wars.jpg?w=300"
+    },
+    {
+      "titulo": "Riot Games não descarta realização do TFT Open no Brasil e revela planos para 2027",
+      "link": "https://br.ign.com/teamfight-tactics/158308/riot-games-nao-descarta-realizacao-do-tft-open-no-brasil-e-revela-planos-para-2027",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/1-20261208-161946-0000_tax1.640.png\" vspace=\"5\" width=\"120\" />Em entrevista ao IGN Brasil, Victoria Degaspari Valentim, Líder Regional de Comunidade de TFT, destacou o crescimento da comunidade brasileira e a int",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Tue, 08 Dec 2026 19:19:56 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/1-20261208-161946-0000_tax1.png"
+    },
+    {
+      "titulo": "Lucia e Jason na vida real: aplicativo inspirado em GTA 6 te deixa enviar \"missões secundárias\" para seu par romântico",
+      "link": "https://br.ign.com/grand-theft-auto-vi/158306/lucia-e-jason-na-vida-real-aplicativo-inspirado-em-gta-6-te-deixa-enviar-missoes-secundarias-para-se",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/news/g/gta-6-insp/gta-6-inspired-app-lets-you-send-your-significant-other-on-r_9peb.640.jpg\" vspace=\"5\" width=\"120\" />Agora você pode fazer com que seu cônjuge faça tarefas que você não quer fazer\n<p>Se o seu conjugê tem passado ma",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Tue, 08 Dec 2026 19:03:13 +0000",
+      "imagem": "https://sm.ign.com/ign_br/news/g/gta-6-insp/gta-6-inspired-app-lets-you-send-your-significant-other-on-r_9peb.jpg"
+    },
+    {
+      "titulo": "[Early Access Program] Build Motion Controls with the Input Action System",
+      "link": "https://devforum.roblox.com/t/early-access-program-build-motion-controls-with-the-input-action-system/5023613",
+      "resumo": "<aside class=\"quote no-group\">\n<blockquote>\n<h3>Key Takeaways</h3>\n<p>Motion sensor input is now available as an Early Access Program, so you can build tilt-to-steer, gyro aiming, and gesture controls that work across mobile devices and supported gamepads using the Input Action System.</p>\n<p><a hre",
+      "fonte": "Roblox - Anúncios",
+      "categoria": "Roblox",
+      "data": "Tue, 08 Dec 2026 19:00:05 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Microsoft Flight Simulator Releases Expert Series 03: The Embraer Praetor 600",
+      "link": "https://news.xbox.com/en-us/2026/12/08/microsoft-flight-simulator-releases-expert-series-03-the-embraer-praetor-600/",
+      "resumo": "<p>The post <a href=\"https://news.xbox.com/en-us/2026/12/08/microsoft-flight-simulator-releases-expert-series-03-the-embraer-praetor-600/\">Microsoft Flight Simulator Releases Expert Series 03: The Embraer Praetor 600</a> appeared first on <a href=\"https://news.xbox.com/en-us\">XBOX Wire</a>.</p>",
+      "fonte": "Xbox Wire",
+      "categoria": "Xbox",
+      "data": "Tue, 08 Dec 2026 19:00:00 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Samsung Now Lets You Play GTA 6 Without A Console",
+      "link": "https://www.gamespot.com/articles/samsung-now-lets-you-play-gta-6-without-a-console/",
+      "resumo": "<p class=\"wp-block-paragraph\">Just before The Game Awards kicks off and Rockstar Games' latest open-world crime sim likely sweeps up the competition, Samsung is giving everyone the opportunity to play <a href=\"https://www.gamespot.com/games/grand-theft-auto-vi/\">Grand Theft Auto 6</a> without a cons",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Tue, 08 Dec 2026 18:51:42 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-image-1.jpg?w=300"
+    },
+    {
+      "titulo": "Ghost Of Tsushima Anime Gets First Trailer, And It Looks Gruesome",
+      "link": "https://www.gamespot.com/articles/ghost-of-tsushima-anime-gets-first-trailer-and-it-looks-gruesome/",
+      "resumo": "<p class=\"wp-block-paragraph\">Crunchyroll surprised fans by dropping a trailer for the Ghost of Tsushima: Legends anime adaptation, and although it's pretty short, it's pretty sweet ... and pretty brutal.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The anime streaming service <a href=\"https://x.com/Crunchy",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Tue, 08 Dec 2026 18:42:29 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/gotla-image.jpg?w=300"
+    },
+    {
+      "titulo": "Cyberpunk 2 Studio Aiming To “Conquer The World” And Avoid Getting Acquired",
+      "link": "https://www.gamespot.com/articles/cyberpunk-2-studio-aiming-to-conquer-the-world-and-avoid-getting-acquired/",
+      "resumo": "<p class=\"wp-block-paragraph\">CD Projekt Red is the biggest developer in Poland and one of the most renowned in the world, so it's only natural that the company might be an acquisition target. That may be, but the Witcher and Cyberpunk studio is not looking to sell.</p>\n\n\n\n<p class=\"wp-block-paragra",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Tue, 08 Dec 2026 18:31:17 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Cyberpunk_eeab80.jpeg?w=300"
+    },
+    {
+      "titulo": "South of Midnight Screenshots",
+      "link": "https://br.ign.com/south-of-midnight/158301/south-of-midnight-screenshots",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/gallery/s/south-of-m/south-of-midnight-screenshots_jq5r.640.jpg\" vspace=\"5\" width=\"120\" />",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Tue, 08 Dec 2026 18:16:06 +0000",
+      "imagem": "https://sm.ign.com/ign_br/gallery/s/south-of-m/south-of-midnight-screenshots_jq5r.jpg"
+    },
+    {
+      "titulo": "South of Midnight ganhará série pelo estúdio de Michelle e Barack Obama",
+      "link": "https://br.ign.com/south-of-midnight/158300/south-of-midnight-ganhara-serie-pelo-estudio-de-michelle-e-barack-obama",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/news/s/south-of-m/south-of-midnight-gets-tv-series-produced-by-barack-and-mich_9s3f.640.jpg\" vspace=\"5\" width=\"120\" />A série será comandada pelo diretor do futuro filme Filhos de Sangue e Osso\n<p><a href=\"https://br.ign.com/south-",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Tue, 08 Dec 2026 18:16:06 +0000",
+      "imagem": "https://sm.ign.com/ign_br/news/s/south-of-m/south-of-midnight-gets-tv-series-produced-by-barack-and-mich_9s3f.jpg"
+    },
+    {
+      "titulo": "Beta fechado de Back 4 Blood 2 vaza no SteamDB, pouco antes do The Game Awards",
+      "link": "https://br.ign.com/back-4-blood/158296/beta-fechado-de-back-4-blood-2-vaza-no-steamdb-pouco-antes-do-the-game-awards",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/news/b/back-4-blo/back-4-blood-2-closed-beta-leaks-on-steamdb-right-before-the_rm8d.640.jpg\" vspace=\"5\" width=\"120\" />\nA única informação concreta na entrada é uma coleção de imagens de biblioteca e ícones do jogo",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Tue, 08 Dec 2026 18:01:39 +0000",
+      "imagem": "https://sm.ign.com/ign_br/news/b/back-4-blo/back-4-blood-2-closed-beta-leaks-on-steamdb-right-before-the_rm8d.jpg"
+    },
+    {
+      "titulo": "Back 4 Blood Gameplay Screenshots",
+      "link": "https://br.ign.com/back-4-blood/158297/back-4-blood-gameplay-screenshots",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/gallery/b/back-4-blo/back-4-blood-gameplay-screenshots_wkdq.640.jpg\" vspace=\"5\" width=\"120\" />",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Tue, 08 Dec 2026 18:00:16 +0000",
+      "imagem": "https://sm.ign.com/ign_br/gallery/b/back-4-blo/back-4-blood-gameplay-screenshots_wkdq.jpg"
+    },
+    {
+      "titulo": "Play Grand Theft Auto VI on Your Samsung Smart TV – No Console Required",
+      "link": "https://news.xbox.com/en-us/2026/12/08/grand-theft-auto-6-xbox-cloud-samsung-tvs-gta/",
+      "resumo": "<p>Today, for the first time, you can play Grand Theft Auto VI, the highest-selling game at launch in XBOX history, without a console on a Samsung Smart TV through XBOX Cloud Gaming. No console. No game downloads. Just your TV, a controller, and a high-speed internet connection. Buy once. Play on yo",
+      "fonte": "Xbox Wire",
+      "categoria": "Xbox",
+      "data": "Tue, 08 Dec 2026 18:00:00 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Anime de Ghost of Tsushima ganha primeiro trailer e lançamento para 2028",
+      "link": "https://br.ign.com/samuraizada/158303/anime-de-ghost-of-tsushima-ganha-primeiro-trailer-e-lancamento-para-2028",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/1-20261208-144608-0000_bf1j.640.jpg\" vspace=\"5\" width=\"120\" />Produção chegará exclusivamente na Crunchyroll\n<p>Ghost of Tsushima Legends, anime baseado na franquia <a href=\"https://br.ign.com/ghost-of-tsushima\" ",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Tue, 08 Dec 2026 17:51:37 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/1-20261208-144608-0000_bf1j.jpg"
+    },
+    {
+      "titulo": "Nova ameaça vem do espaço enquanto Kong sofre com infecção em trailer de Godzilla x Kong: Supernova",
+      "link": "https://br.ign.com/godzilla-x-kong-supernova/158295/nova-ameaca-vem-do-espaco-enquanto-kong-sofre-com-infeccao-em-trailer-de-godzilla-x-kong-supernova",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/feature/g/godzilla-x/godzilla-x-kong-supernova-director-teases-new-cosmic-villain_wa5k.640.jpg\" vspace=\"5\" width=\"120\" />Quem salvará a Terra com Kong indisponível?\n<p>O primeiro trailer completo de Godzila vs. Kong: Supernova acab",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Tue, 08 Dec 2026 17:41:24 +0000",
+      "imagem": "https://sm.ign.com/ign_br/feature/g/godzilla-x/godzilla-x-kong-supernova-director-teases-new-cosmic-villain_wa5k.jpg"
+    },
+    {
+      "titulo": "Sony’s All-Digital PlayStation Future Appears Irreversible Now – Report",
+      "link": "https://www.gamespot.com/articles/sonys-all-digital-playstation-future-appears-irreversible-now-report/",
+      "resumo": "<p class=\"wp-block-paragraph\">While we know <a href=\"https://www.gamespot.com/articles/sony-confirms-playstation-disc-production-will-end-in-2028/\">Sony intends to kill off its physical disc production for PlayStation games in January 2028</a>, there's reportedly new confirmation that the cut-off da",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Tue, 08 Dec 2026 17:26:33 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Corncob-TV.jpg?w=300"
+    },
+    {
+      "titulo": "“Sinto que a nova proposta foge um pouco dessa performance de masculinidade mais exacerbada”: pesquisadoras discutem impacto de Lucia na representação feminina em GTA",
+      "link": "https://br.ign.com/grand-theft-auto-vi/158292/sinto-que-a-nova-proposta-foge-um-pouco-dessa-performance-de-masculinidade-mais-exacerbada-pesquisad",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/news/r/rockstar-h/rockstar-hinted-at-gta-6s-big-early-game-twist-without-any-o_k6a3.640.jpg\" vspace=\"5\" width=\"120\" />\nMas nem tudo são flores",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Tue, 08 Dec 2026 17:23:42 +0000",
+      "imagem": "https://sm.ign.com/ign_br/news/r/rockstar-h/rockstar-hinted-at-gta-6s-big-early-game-twist-without-any-o_k6a3.jpg"
+    },
+    {
+      "titulo": "Frank Miller, The Comic Book Legend Who Redefined Batman And Daredevil, Has Died",
+      "link": "https://www.gamespot.com/articles/frank-miller-the-comic-book-legend-who-redefined-batman-and-daredevil-has-died/",
+      "resumo": "<figure class=\"wp-block-image size-large\"><img alt=\"\" class=\"wp-image-1987299\" height=\"576\" src=\"https://www.gamespot.com/wp-content/uploads/2026/12/frank-miller.jpg?w=636\" style=\"cursor: zoom-in;\" width=\"1024\" /><figcaption class=\"wp-element-caption\"><em>Image credit: Getty Images / Daniel Boczarsk",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Tue, 08 Dec 2026 17:18:16 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/frank-miller.jpg?w=300"
+    },
+    {
+      "titulo": "Witcher 4 Dev Is Embracing AI For Efficiency, Not Creativity, Studio Claims",
+      "link": "https://www.gamespot.com/articles/witcher-4-dev-is-embracing-ai-for-efficiency-not-creativity-studio-claims/",
+      "resumo": "<p class=\"wp-block-paragraph\"><a href=\"https://www.gamespot.com/gallery/the-witcher-4-release-date-trailer-news/2900-5228/\">The Witcher 4</a> studio CD Projekt Red has confirmed that it's developing new artificial intelligence tools, but not to create assets or art, necessarily.</p>\n\n\n\n<p class=\"wp-",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Tue, 08 Dec 2026 17:11:38 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/witcher4-Large.jpeg?w=300"
+    },
+    {
+      "titulo": "Relive your year of gaming with PlayStation Wrap-Up 2026, available starting this week",
+      "link": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/",
+      "resumo": "What a year for video games! 2026 has been packed with awesome releases like Marvel’s Wolverine, Saros, MARVEL Tōkon: Fighting Souls, Resident Evil Requiem, Control Resonant, and of course, Grand Theft Auto VI, among many others.&#160; To celebrate and look back at the year, we’re launching PlayStat",
+      "fonte": "PlayStation Blog",
+      "categoria": "PlayStation",
+      "data": "Tue, 08 Dec 2026 16:00:04 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Now Nickelodeon Is Jumping Into The Cosy Gaming Scene",
+      "link": "https://www.nintendolife.com/news/2026/12/now-nickelodeon-is-jumping-into-the-cosy-gaming-scene",
+      "resumo": "<p><strong>Pitching up in Spring 2027.</strong></p><p>Cartoon characters starring in a life sim seems like a no brainer, so it comes as a surprise that Nickelodeon hasn't done this before. After all, we've seen RPGs, platformers, and fighting games from Nick's huge trove of animated friends.</p><p>W",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Tue, 08 Dec 2026 15:45:00 GMT",
+      "imagem": "https://images.nintendolife.com/887885f5d2204/large.jpg"
+    },
+    {
+      "titulo": "Sonic The Hedgehog 4 Official Clip Released, Full Trailer Coming Tomorrow",
+      "link": "https://www.nintendolife.com/news/2026/12/sonic-the-hedgehog-4-official-clip-released-full-trailer-coming-tomorrow",
+      "resumo": "<p><strong>Get your first glimpse now.</strong></p><p>Paramount Pictures has released the first clip from <strong>Sonic the Hedgehog 4</strong>, the latest entry in the Sonic movie franchise.</p><p>A full trailer is scheduled to launch tomorrow, <strong>9th December</strong>, but for now you can che",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Tue, 08 Dec 2026 14:30:00 GMT",
+      "imagem": "https://images.nintendolife.com/54aa558a49f26/large.jpg"
+    },
+    {
+      "titulo": "Critical Role Teams Up With Iggy Pop (Yes, Really) In This Rocking Narrative RPG",
+      "link": "https://www.nintendolife.com/news/2026/12/critical-role-teams-up-with-iggy-pop-yes-really-in-this-rocking-narrative-rpg",
+      "resumo": "<p><strong>Launching on Switch 2 next year.</strong></p><p><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/rockbeasts\">Rockbeasts</a> piqued our interest when we first locked eyes on it at last year's <a href=\"https://www.nintendolife.com/news/2025/12/icymi-tgas-day-of-the-devs-showcas",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Tue, 08 Dec 2026 14:00:00 GMT",
+      "imagem": "https://images.nintendolife.com/ee1723f55b633/large.jpg"
+    },
+    {
+      "titulo": "Announcing Nickelodeon Cozy Adventures, coming to PS5 Spring 2027",
+      "link": "https://blog.playstation.com/2026/12/08/announcing-nickelodeon-cozy-adventures-coming-to-ps5-spring-2027/",
+      "resumo": "Have you ever wanted to hang out with Nickelodeon characters from iconic franchises including SpongeBob, Avatar the Last Airbender, TMNT, and Garfield? Well, that’s what Nickelodeon Cozy Adventures is all about! A bright, colorful and cozy journey awaits, where you and your favorite Nickelodeon char",
+      "fonte": "PlayStation Blog",
+      "categoria": "PlayStation",
+      "data": "Tue, 08 Dec 2026 13:30:15 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Despite Being Invite Only, Zelda Playable & Electric Ocarinas Sell Out In Minutes (Europe)",
+      "link": "https://www.nintendolife.com/news/2026/12/despite-being-invite-only-zelda-playable-and-electric-ocarinas-sell-out-in-minutes-europe",
+      "resumo": "<p><strong>Update: Link and you'll miss it.</strong></p><p>We've been keeping an eye out for news of Nintendo's playable and electric ocarinas going on sale in Europe for a good while now. It looks like sales are just around the corner, but you're going to need to jump through some hoops if you want",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Tue, 08 Dec 2026 13:30:00 GMT",
+      "imagem": "https://images.nintendolife.com/eaad7a33a6355/large.jpg"
+    },
+    {
+      "titulo": "Invasion of the Automatons in Helldivers 2’s Wings of Annihilation Major Update, out now",
+      "link": "https://blog.playstation.com/2026/12/08/invasion-of-the-automatons-in-helldivers-2s-wings-of-annihilation-major-update-out-now/",
+      "resumo": "Since the battle of Cyberstan and Operation Valid Pretext, we have known the bloodthirsty Automatons would one day threaten our sovereignty with their warmongering war machines. Today, Helldivers, is that day. In an unprecedented and unjustifiable invasion of freedom, a massive Automaton armada has ",
+      "fonte": "PlayStation Blog",
+      "categoria": "PlayStation",
+      "data": "Tue, 08 Dec 2026 13:01:09 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Long Live the Divers! Dune Comes to Helldivers 2",
+      "link": "https://news.xbox.com/en-us/2026/12/08/helldivers-2-dune-legendary-warbond/",
+      "resumo": "<p>The Helldivers stand always on the precipice of war – that great cliff overlooking the sands stained by oil, dotted by carapace and bolt alike. You are the elite peacekeepers, the righteous soldiers of freedom chosen by Liberty to help unite the galaxy under Managed Democracy. To show our allegia",
+      "fonte": "Xbox Wire",
+      "categoria": "Xbox",
+      "data": "Tue, 08 Dec 2026 13:00:00 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Cyberpunk 2077 Update Improves Switch 2 Performance, Here Are The Full Patch Notes",
+      "link": "https://www.nintendolife.com/news/2026/12/cyberpunk-2077-update-improves-switch-2-performance-here-are-the-full-patch-notes",
+      "resumo": "<p><strong>Read it, choom.</strong></p><p>CD Projekt Red has gone ahead and updated <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/cyberpunk-2077-ultimate-edition\">Cyberpunk 2077: Ultimate Edition</a> <em>again</em> with <a href=\"https://www.cyberpunk.net/en/news/52183/patch-2-51-hits",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Tue, 08 Dec 2026 12:45:00 GMT",
+      "imagem": "https://images.nintendolife.com/f096b6bb54075/large.jpg"
+    },
+    {
+      "titulo": "Upcoming Pokémon TCG Movie Continues To Look Weird And Wonderful In New Teaser",
+      "link": "https://www.nintendolife.com/news/2026/12/upcoming-pokemon-tcg-movie-continues-to-look-weird-and-wonderful-in-new-teaser",
+      "resumo": "<p><strong>Mimikyute!</strong></p><p>Back at the <a href=\"https://www.nintendolife.com/news/2026/08/pokemons-trading-card-game-is-getting-a-movie-in-2027\">World Championships closing ceremony</a> in August, TPC shared our first look at <strong>Pokémon Wild Card</strong>, an upcoming animated movie b",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Tue, 08 Dec 2026 11:30:00 GMT",
+      "imagem": "https://images.nintendolife.com/8246f5795ad10/large.jpg"
     },
     {
       "titulo": "Metroid Ravenous Decorative Cards And Pin Set Pre-Order Bonuses Revealed",
@@ -129,15 +471,6 @@
       "imagem": ""
     },
     {
-      "titulo": "Nintendo Music's Personalised 2026 'Year In Review' Is Now Live",
-      "link": "https://www.nintendolife.com/news/2026/12/nintendo-musics-personalised-2026-year-in-review-is-now-live",
-      "resumo": "<p><strong>\"See how long you spent listening\".</strong></p><p></p><p>If you're still using the <a href=\"https://www.nintendolife.com/games/mobile/nintendo_music\">Nintendo Music</a> app on a regular basis, your official \"<strong>2026: Year in Review</strong>\" stats should now be live.</p><p>Read the ",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Tue, 08 Dec 2026 01:30:00 GMT",
-      "imagem": "https://images.nintendolife.com/b75f39e1c299a/large.jpg"
-    },
-    {
       "titulo": "PlayStation Portal update brings cloud streaming for child accounts, redesigned quick menu, more",
       "link": "https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more/",
       "resumo": "Today, we&#8217;re rolling out a new system software update for PlayStation Portal remote player* globally, bringing new features and improvements designed to make the experience on PS Portal more accessible and convenient for players and families. One of the latest additions is support for Cloud St",
@@ -145,15 +478,6 @@
       "categoria": "PlayStation",
       "data": "Tue, 08 Dec 2026 01:00:37 +0000",
       "imagem": "https://blog.playstation.com/uploads/2026/12/41b8a1543c08e7bf1759a1e47f51f847453ce7a8.mp4"
-    },
-    {
-      "titulo": "Rayman Legends Retold Cheat Code Unlocks \"Hidden Anti-AI\" Message",
-      "link": "https://www.nintendolife.com/news/2026/12/rayman-legends-retold-cheat-code-unlocks-hidden-anti-ai-message",
-      "resumo": "<p><strong>\"Devs are people, and without devs, there are no games\".</strong></p><p>Rayman returned last week with a remake of <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/rayman-legends-retold\">Rayman Legends Retold</a> and it's been discovered there's a \"hidden anti-AI\" message in ",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Tue, 08 Dec 2026 00:30:00 GMT",
-      "imagem": "https://images.nintendolife.com/d237b0fdcd638/large.jpg"
     },
     {
       "titulo": "Introducing Spawn Effects",
@@ -219,42 +543,6 @@
       "imagem": ""
     },
     {
-      "titulo": "Studio MCP Server Updates: More Open Cloud Access and Avatar Item Validation",
-      "link": "https://devforum.roblox.com/t/studio-mcp-server-updates-more-open-cloud-access-and-avatar-item-validation/5014640",
-      "resumo": "<aside class=\"quote no-group\">\n<blockquote>\n<h3>Key Takeaways</h3>\n<p>Your agent can now use more of Open Cloud, including legacy APIs. New scopes show up as soon as they’re released.</p>\n<p>A new Skill helps your agent find and fix avatar item validation errors.</p>\n</blockquote>\n</aside>\n<hr />\n<p",
-      "fonte": "Roblox - Anúncios",
-      "categoria": "Roblox",
-      "data": "Thu, 03 Dec 2026 23:07:38 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "Rayman Legends Retold Out Now: Building on Artistic Legacy",
-      "link": "https://news.xbox.com/en-us/2026/12/03/rayman-legends-retold-art-direction/",
-      "resumo": "<p>Rayman Legends Retold is out now for XBOX Series X&#124;S. Join Rayman, Globox, Barbara, Grand Minimus, and Murphy in an expanded adventure to bring peace back to the Glade of Dreams when a shadowy villain begins spreading chaos across the realms. The game is playable solo or with up to four play",
-      "fonte": "Xbox Wire",
-      "categoria": "Xbox",
-      "data": "Thu, 03 Dec 2026 17:00:00 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "PlayStation Link wireless technology expands to more gaming accessories",
-      "link": "https://blog.playstation.com/2026/12/03/playstation-link-wireless-technology-expands-to-more-gaming-accessories/",
-      "resumo": "In 2023, we introduced PlayStation Link alongside a new range of accessories, including PlayStation Portal remote player, Pulse Elite wireless headset, and Pulse Explore wireless earbuds. Our goal was to bring low-latency, lossless wireless audio to players so they can hear the action as it happens ",
-      "fonte": "PlayStation Blog",
-      "categoria": "PlayStation",
-      "data": "Thu, 03 Dec 2026 14:31:04 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "PlayStation Partner Awards 2026 Japan Asia winners announced",
-      "link": "https://blog.playstation.com/2026/12/03/playstation-partner-awards-2026-japan-asia-winners-announced/",
-      "resumo": "Today, December 3 – Sony Interactive Entertainment (SIE) held the PlayStation Partner Awards 2026 Japan Asia to celebrate standout PlayStation titles from creators across Japan and Asia. Read on to see this year’s winners. Now in its 32nd edition since debuting as the PlayStation Awards in 1995, the",
-      "fonte": "PlayStation Blog",
-      "categoria": "PlayStation",
-      "data": "Thu, 03 Dec 2026 13:00:09 +0000",
-      "imagem": ""
-    },
-    {
       "titulo": "Team Fortress 2 Update Released",
       "link": "https://store.steampowered.com/news/293917/",
       "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security and stability improvements<br /></ul>",
@@ -291,78 +579,6 @@
       "imagem": ""
     },
     {
-      "titulo": "Obsession Star Inde Navarrette Played GTA 6 To “Calm Down” Ahead Of Golden Globe Nominations",
-      "link": "https://www.gamespot.com/articles/obsession-star-inde-navarrette-played-gta-6-to-calm-down-ahead-of-golden-globe-nominations/",
-      "resumo": "<p class=\"wp-block-paragraph\">Actor Inde Navarrette received her first-ever Golden Globe nomination for her starring role in the indie horror hit Obsession, and the night before the nominations were revealed, she turned to video games to calm her nerves.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><a href=",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Mon, 07 Dec 2026 21:07:37 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Inde-Large.jpeg?w=300"
-    },
-    {
-      "titulo": "Novo vídeo de The Witcher 4 ilustra um dos problemas dos jogos eletrônicos modernos",
-      "link": "https://br.ign.com/the-witcher-4-1/158257/novo-video-de-the-witcher-4-ilustra-um-dos-problemas-dos-jogos-eletronicos-modernos",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/news/t/the-witche/the-witcher-4-will-have-a-comparable-leap-from-gta-5-to-gta_pfbv.640.jpg\" vspace=\"5\" width=\"120\" />Apresentação marcada para o The Game Awards possui um lado negativo\nA forma de comunicação ilustra um dos piores h",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Mon, 07 Dec 2026 21:01:40 +0000",
-      "imagem": "https://sm.ign.com/ign_br/news/t/the-witche/the-witcher-4-will-have-a-comparable-leap-from-gta-5-to-gta_pfbv.jpg"
-    },
-    {
-      "titulo": "Metro 2039: 18 minutos exclusivos de gameplay do novo jogo da franquia da 4A Games",
-      "link": "https://br.ign.com/metro-2039/158260/metro-2039-18-minutos-exclusivos-de-gameplay-do-novo-jogo-da-franquia-da-4a-games",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/preview/m/metro-2039/metro-2039-shows-off-18-minutes-of-exclusive-new-gameplay-ig_vsa9.640.jpg\" vspace=\"5\" width=\"120\" />Cuidado com... bem, tudo\n<p>Metro 2039 é o mais recente título da série de jogos de tiro em primeira pessoa pó",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Mon, 07 Dec 2026 20:55:03 +0000",
-      "imagem": "https://sm.ign.com/ign_br/preview/m/metro-2039/metro-2039-shows-off-18-minutes-of-exclusive-new-gameplay-ig_vsa9.jpg"
-    },
-    {
-      "titulo": "You’ll Be Sitting In This Expensive Halo Chair For A Few Years Until The Next Game Arrives",
-      "link": "https://www.gamespot.com/articles/youll-be-sitting-in-this-expensive-halo-chair-for-a-few-years-until-the-next-game-arrives/",
-      "resumo": "<p class=\"wp-block-paragraph\">The future of Halo is coming into focus, as Microsoft has <a href=\"https://www.gamespot.com/articles/all-the-major-xbox-changes-microsoft-announced-today-layoffs-halo-changing-hands-and-more/\">shifted the series to Activision</a> and assigned a new team, <a href=\"https:",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Mon, 07 Dec 2026 20:13:35 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/HaloChair-Large.jpeg?w=300"
-    },
-    {
-      "titulo": "Pokémon traz Ash Ketchum de volta após 4 anos para um novo projeto de televisão",
-      "link": "https://br.ign.com/pokemon/158258/pokemon-traz-ash-ketchum-de-volta-apos-4-anos-para-um-novo-projeto-de-televisao",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/imagem_kty8.640.jpg\" vspace=\"5\" width=\"120\" />Pokémon Research! Pika Pika estreia em janeiro\nNovidade revisitará alguns dos momentos mais icônicos de Ash e Pikachu.",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Mon, 07 Dec 2026 20:01:40 +0000",
-      "imagem": "https://sm.ign.com/ign_br/screenshot/default/imagem_kty8.jpg"
-    },
-    {
-      "titulo": "Ocarina Of Time Makes Final Round Of The Game Awards: Players' Voice",
-      "link": "https://www.nintendolife.com/news/2026/12/ocarina-of-time-makes-final-round-of-the-game-awards-players-voice",
-      "resumo": "<p><strong>Update 2: Voting ends 9th December.</strong></p><p>The Game Awards airs next week, and apart from the critic awards, there's also the Players' Voice award, which takes place across three rounds and gives the fans three chances to vote.</p><p>The 30 nominees for this \"100% fan voted award\"",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Mon, 07 Dec 2026 19:45:00 GMT",
-      "imagem": "https://images.nintendolife.com/c31a1996aa7cc/large.jpg"
-    },
-    {
-      "titulo": "Designer de Star Wars viu um caminhão em um catálogo da década de 60 e o transformou em um veículo famoso até hoje",
-      "link": "https://br.ign.com/star-wars/158256/designer-de-star-wars-viu-um-caminhao-em-um-catalogo-da-decada-de-60-e-o-transformou-em-um-veiculo-f",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/imagem_g16q.640.jpg\" vspace=\"5\" width=\"120\" />O AT-AT foi inspirado em ilustrações futuristas de Syd Meat\nA trilogia clássica de Star Wars, com seus designs icônicos, teve um impacto duradouro no gênero da ficção",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Mon, 07 Dec 2026 19:01:37 +0000",
-      "imagem": "https://sm.ign.com/ign_br/screenshot/default/imagem_g16q.jpg"
-    },
-    {
-      "titulo": "Gallery: Fangamer's Christmas Decs Are Guaranteed To Spread Some Indie Festive Cheer",
-      "link": "https://www.nintendolife.com/news/2026/12/gallery-fangamers-christmas-decs-are-guaranteed-to-spread-some-indie-festive-cheer",
-      "resumo": "<p><strong>Mina the Ho-ho-hollower.</strong></p><p>We love a bit of gaming merch here at Nintendo Life. Our shelves are positively packed with figures, boxes, and other paraphernalia to showcase our passions, and now, thanks to the good folk over at Fangamer, our Christmas trees are suitably bedecke",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Mon, 07 Dec 2026 19:00:00 GMT",
-      "imagem": "https://images.nintendolife.com/7a778226dd4a0/large.jpg"
-    },
-    {
       "titulo": "Be Part of What’s Next for 2D on Roblox",
       "link": "https://devforum.roblox.com/t/be-part-of-what%E2%80%99s-next-for-2d-on-roblox/5022211",
       "resumo": "<aside class=\"quote no-group\">\n<blockquote>\n<p>Roblox Studio has a growing set of native tools for building 2D games, some fully released and some in Studio Beta.</p>\n<p>Enable the betas in File &gt; Beta Features, start building, and share what you’re making.</p>\n</blockquote>\n</aside>\n<p>Hi Creato",
@@ -370,15 +586,6 @@
       "categoria": "Roblox",
       "data": "Mon, 07 Dec 2026 18:47:25 +0000",
       "imagem": ""
-    },
-    {
-      "titulo": "Order Invites For Zelda Playable & Electric Ocarinas Will Be Going Out Tomorrow (Europe)",
-      "link": "https://www.nintendolife.com/news/2026/12/order-invites-for-zelda-playable-and-electric-ocarinas-will-be-going-out-tomorrow-europe",
-      "resumo": "<p><strong>Update: It's almost time.</strong></p><p>We've been keeping an eye out for news of Nintendo's playable and electric ocarinas going on sale in Europe for a good while now. It looks like sales are just around the corner, but you're going to need to jump through some hoops if you want to get",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Mon, 07 Dec 2026 18:30:00 GMT",
-      "imagem": "https://images.nintendolife.com/eaad7a33a6355/large.jpg"
     },
     {
       "titulo": "Blizzard Announces BlizzCon 2028",
@@ -399,15 +606,6 @@
       "imagem": ""
     },
     {
-      "titulo": "Require-by-String Aliases Now Available",
-      "link": "https://devforum.roblox.com/t/require-by-string-aliases-now-available/5022154",
-      "resumo": "<aside class=\"quote no-group\">\n<blockquote>\n<h3>Key Takeaways</h3>\n<p>Require-by-string now supports custom aliases in Roblox. You can define short names like <code>@Packages</code> in a <code>.config</code> ModuleScript and require them from any script beneath that folder.</p>\n<p>Create a .config i",
-      "fonte": "Roblox - Anúncios",
-      "categoria": "Roblox",
-      "data": "Mon, 07 Dec 2026 18:00:16 +0000",
-      "imagem": ""
-    },
-    {
       "titulo": "PlayStation Store: November 2026’s top downloads",
       "link": "https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads/",
       "resumo": "It&#8217;s time to see which PS5, PS4, PS VR2, and free-to-play games topped last month&#8217;s download charts. In November, Grand Theft Auto VI led the PS5 charts in the U.S. and EU. Meanwhile, Call of Duty Warzone rose to the top of the free-to-play charts. Check out the full listings below. What",
@@ -417,105 +615,6 @@
       "imagem": ""
     },
     {
-      "titulo": "Duskfade, The Beautiful Kingdom Hearts-Esque 3D Platformer, Is Getting Free DLC",
-      "link": "https://www.nintendolife.com/news/2026/12/duskfade-the-beautiful-kingdom-hearts-esque-3d-platformer-is-getting-free-dlc",
-      "resumo": "<p><strong>Coming \"very soon\" to Switch 2.</strong></p><p>Developer Weird Beluga has <a class=\"external\" href=\"https://steamcommunity.com/games/2542020/announcements/detail/687524138834724859\">announced</a> free DLC for its lovely 3D platformer, <a href=\"https://www.nintendolife.com/games/nintendo-s",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Mon, 07 Dec 2026 18:00:00 GMT",
-      "imagem": "https://images.nintendolife.com/e148f9ad7dea8/large.jpg"
-    },
-    {
-      "titulo": "BlizzCon Will Skip 2027, But Franchise Showcases Will Return",
-      "link": "https://www.gamespot.com/articles/blizzcon-will-skip-2027-but-franchise-showcases-will-return/",
-      "resumo": "<p class=\"wp-block-paragraph\">Developer Blizzard's fan convention BlizzCon will take 2027 off, but fans of its games will still get updates on what's next for World of Warcraft, Diablo, and Overwatch via dedicated showcases next year.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Blizzard announced in a <a h",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Mon, 07 Dec 2026 18:00:00 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/BlizzCon-Skips-2027.jpg?w=300"
-    },
-    {
-      "titulo": "GTA 6 Is Bigger Than Christmas (Music)",
-      "link": "https://www.gamespot.com/articles/gta-6-is-bigger-than-christmas-music/",
-      "resumo": "<p class=\"wp-block-paragraph\">The latest Billboard charts have landed, and <a href=\"https://www.gamespot.com/articles/gta-6-guides-hub-how-to-do-everything-in-grand-theft-auto-6/\">Grand Theft Auto 6'</a>s official album remained No. 1 on the Billboard 200 chart. In its first week, <a href=\"https://w",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Mon, 07 Dec 2026 17:59:30 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_09.jpg?w=300"
-    },
-    {
-      "titulo": "EA’s Iron Man “May Have” Used Generative AI",
-      "link": "https://www.gamespot.com/articles/eas-iron-man-may-have-used-generative-ai/",
-      "resumo": "<p class=\"wp-block-paragraph\">EA's upcoming <a href=\"https://www.gamespot.com/articles/marvel-iron-man-trailer/\">Iron Man game</a> from Motive Studio \"may have\" been developed in part using generative AI technologies.</p>\n\n\n\n<p class=\"wp-block-paragraph\">A <a href=\"https://store.steampowered.com/app",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Mon, 07 Dec 2026 17:58:53 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/ironmangame.png?w=300"
-    },
-    {
-      "titulo": "Xbox Now Lets You Sign In The Way Most Platforms Do",
-      "link": "https://www.gamespot.com/articles/xbox-now-lets-you-sign-in-the-way-most-platforms-do/",
-      "resumo": "<p class=\"wp-block-paragraph\">Microsoft is rolling out changes to the Xbox account system with the aim of making it faster and easier to create an account, sign in, and start playing.</p>\n\n\n\n<p class=\"wp-block-paragraph\">How? According to an <a href=\"https://news.xbox.com/en-us/2026/12/07/xbox-sign-",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Mon, 07 Dec 2026 17:58:09 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Xboxreset.png?w=300"
-    },
-    {
-      "titulo": "GTA 6’s Bulletproof Car Hype Is A Little Overblown",
-      "link": "https://www.gamespot.com/articles/gta-6-bulletproof-car-hype-is-a-little-overblown/",
-      "resumo": "<p class=\"wp-block-paragraph\">The <a href=\"https://www.gamespot.com/articles/best-standout-vehicles-to-find-in-gta-6/\">best car in GTA 6</a> comes down to personal taste--unless you prefer motorcycles because you're <em>cool</em>--but in terms of durability, don't expect even the burliest muscle car",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Mon, 07 Dec 2026 17:50:36 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Lucia-bullet-resistant-car.jpg?w=300"
-    },
-    {
-      "titulo": "Resident Evil Veronica, The Witcher 4 e mais: o que esperar do The Game Awards 2026",
-      "link": "https://br.ign.com/the-game-awards/158255/resident-evil-veronica-the-witcher-4-e-mais-o-que-esperar-do-the-game-awards-2026",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/feature/w/what-to-ex/what-to-expect-from-the-game-awards-2026_fuze.640.jpg\" vspace=\"5\" width=\"120\" />\nPrevisões sobre todas as grandes surpresas do dia 10 de dezembro",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Mon, 07 Dec 2026 17:33:20 +0000",
-      "imagem": "https://sm.ign.com/ign_br/feature/w/what-to-ex/what-to-expect-from-the-game-awards-2026_fuze.jpg"
-    },
-    {
-      "titulo": "UK Charts: Rayman Makes An Honest Start, But It's Not Enough To Trouble The Big Boys",
-      "link": "https://www.nintendolife.com/news/2026/12/uk-charts-rayman-makes-an-honest-start-but-its-not-enough-to-trouble-the-big-boys",
-      "resumo": "<p><strong>The Legend of Rayman.</strong></p><p>After a week away, the latest look at the UK charts is in, and it's a familiar picture at the top of the table.</p><p>Naturally, <a href=\"https://www.pushsquare.com/games/ps5/grand_theft_auto_6\">Grand Theft Auto 6</a> is still the fairest of them all, ",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Mon, 07 Dec 2026 17:30:00 GMT",
-      "imagem": "https://images.nintendolife.com/d89dc87ae87ed/large.jpg"
-    },
-    {
-      "titulo": "Why This Totally Unrealistic GTA 6 Feature Is In The Game",
-      "link": "https://www.gamespot.com/articles/why-this-totally-unrealistic-gta-6-feature-is-in-the-game/",
-      "resumo": "<p class=\"wp-block-paragraph\">The attention to detail in Rockstar's <a href=\"https://www.gamespot.com/articles/gta-6-guides-hub-how-to-do-everything-in-grand-theft-auto-6/\">Grand Theft Auto 6</a> is, in many instances, frankly absurd--but the game also takes some creative liberties in areas. </p>\n\n\n",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Mon, 07 Dec 2026 16:53:44 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/kalaga_af266d.jpg?w=300"
-    },
-    {
-      "titulo": "“Temos conteúdo para todos os gostos”: vice-presidente de Community da Crunchyroll destaca novas obras para o futuro da nova geração de animes",
-      "link": "https://br.ign.com/crunchyroll/158252/temos-conteudo-para-todos-os-gostos-vice-presidente-de-community-da-crunchyroll-destaca-novas-obras",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/crunchyroll-editorial-hero-image-general_3fes.640.png\" vspace=\"5\" width=\"120\" />\nComunidade de animes cresce a cada ano que passa",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Mon, 07 Dec 2026 16:21:24 +0000",
-      "imagem": "https://sm.ign.com/ign_br/screenshot/default/crunchyroll-editorial-hero-image-general_3fes.png"
-    },
-    {
-      "titulo": "Carly Rae Jepsen Drives Hilariously Badly In GTA 6 To Her Own Song, And I Love It",
-      "link": "https://www.gamespot.com/articles/carly-rae-jepsen-drives-hilariously-badly-in-gta-6-to-her-own-song-and-i-love-it/",
-      "resumo": "<p class=\"wp-block-paragraph\">There are these beautiful moments in <a href=\"https://www.gamespot.com/games/grand-theft-auto-vi/\">GTA 6</a> when you're doing something cool--like landing a sick jump or making a speedy getaway--and the right song plays at the right time. That's exactly what happened w",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Mon, 07 Dec 2026 16:18:36 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/CarlyRaeJepsen.jpg?w=300"
-    },
-    {
       "titulo": "Faster, Simpler Ways to Sign In with XBOX",
       "link": "https://news.xbox.com/en-us/2026/12/07/xbox-sign-in-faster-simpler-apple-google/",
       "resumo": "<p>Starting this week, creating an account with XBOX is twice as fast. With new sign-in options, getting started is fast and simple. This is just the start of our work and you should expect more improvements in the new year. Eligible adults can now create a new XBOX account using the Apple or Google",
@@ -523,33 +622,6 @@
       "categoria": "Xbox",
       "data": "Mon, 07 Dec 2026 16:00:00 +0000",
       "imagem": ""
-    },
-    {
-      "titulo": "Millennium Falcon para chamar de sua! LEGO da famosa nave de Star Wars despenca de preço com 36% OFF no Mercado Livre",
-      "link": "https://br.ign.com/descontos/158251/millennium-falcon-para-chamar-de-sua-lego-da-famosa-nave-de-star-wars-despenca-de-preco-com-36-off-n",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_6gyp.640.png\" vspace=\"5\" width=\"120\" />\nCom 921 peças, o LEGO recria a icônica Millennium Falcon, nave pilotada por Han Solo e Chewbacca na saga Star Wa",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Mon, 07 Dec 2026 15:51:19 +0000",
-      "imagem": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_6gyp.png"
-    },
-    {
-      "titulo": "McAfee Total Protection Plus fica mais barato em oferta de assinatura anual",
-      "link": "https://br.ign.com/descontos/158250/mcafee-total-protection-plus-fica-mais-barato-em-oferta-de-assinatura-anual",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/shutterstock-2770090771_smsj.640.jpg\" vspace=\"5\" width=\"120\" />\nAssinatura anual reúne ferramentas de segurança para computadores e outros aparelhos, com recursos de proteção contra ameaças digitais e navegação m",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Mon, 07 Dec 2026 14:38:42 +0000",
-      "imagem": "https://sm.ign.com/ign_br/screenshot/default/shutterstock-2770090771_smsj.jpg"
-    },
-    {
-      "titulo": "\"Não sei que molho é esse\": dubladores de Diários de uma Apotecária ficam cada vez mais surpresos com a popularidade do anime e revelam o que esperam da continuação da 3ª temporada",
-      "link": "https://br.ign.com/the-apothecary-diaries/158231/nao-sei-que-molho-e-esse-dubladores-de-diarios-de-uma-apotecaria-ficam-cada-vez-mais-surpresos-com-a",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/1-20261204-130226-0000_ngfg.640.jpg\" vspace=\"5\" width=\"120\" />Gigi Patta e Douglas Guedes revelam o interior de seus personagens e expectativas dos próximos episódios da 3ª temporada\n<p>Com a 3ª temporada de <a h",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Mon, 07 Dec 2026 14:01:29 +0000",
-      "imagem": "https://sm.ign.com/ign_br/screenshot/default/1-20261204-130226-0000_ngfg.jpg"
     },
     {
       "titulo": "Team Fortress 2 Update Released",
@@ -597,24 +669,6 @@
       "imagem": ""
     },
     {
-      "titulo": "Here’s Everything We Know Will Be At The Game Awards This Year (So Far)",
-      "link": "https://www.gamespot.com/articles/heres-everything-we-know-will-be-at-the-game-awards-this-year-so-far/",
-      "resumo": "<p class=\"wp-block-paragraph\">With the holidays comes The Game Awards, the annual awards show/trailer extravaganza hosted by Geoff Keighley. The 2026 edition of TGA is coming December 10, but the social media teaser have already begun to sprout--some by the companies making the games, and some by Ke",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Fri, 04 Dec 2026 20:53:01 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/witcher.jpg?w=300"
-    },
-    {
-      "titulo": "Invincible VS: Get an Exclusive, Behind-the-Scenes Look at Agent Spider Ahead of His December 8 Debut",
-      "link": "https://news.xbox.com/en-us/2026/12/04/invincible-vs-agent-spider/",
-      "resumo": "<p>Get ready to swing into action! Invincible VS Season 3 arrives December 8, bringing new content, challenges and its newest playable fighter, Agent Spider. The interdimensional superhero joins the game’s growing roster with web-slinging abilities, high-tech gadgets and an unpredictable fighting st",
-      "fonte": "Xbox Wire",
-      "categoria": "Xbox",
-      "data": "Fri, 04 Dec 2026 20:30:00 +0000",
-      "imagem": ""
-    },
-    {
       "titulo": "[Studio Beta] ParticleEmitter Secondary Detail Texture, Warp, and Alpha Erosion Effects",
       "link": "https://devforum.roblox.com/t/studio-beta-particleemitter-secondary-detail-texture-warp-and-alpha-erosion-effects/5016333",
       "resumo": "<aside class=\"quote no-group\">\n<blockquote>\n<h3>Key Takeaways</h3>\n<p><code>ParticleEmitter</code> and <code>ParticleEmitter2D</code> now support <strong>Detail</strong> and <strong>Warp</strong> textures along with <strong>Alpha Erosion</strong>, letting you create rich, organic, animated VFX (like",
@@ -642,15 +696,6 @@
       "imagem": ""
     },
     {
-      "titulo": "Gear Up For The Holidays With XBOX Accessories",
-      "link": "https://news.xbox.com/en-us/2026/12/04/designed-for-xbox-holiday-gift-guide-2026/",
-      "resumo": "<p>Looking for the right gift for the player in your life? This year&#8217;s guide has something for every kind of gamer and every budget. You&#8217;ll find deals on custom controllers with XBOX Design Lab, limited editions inspired by Gears of War: E-Day and Forza Horizon 6, and Designed for XBOX h",
-      "fonte": "Xbox Wire",
-      "categoria": "Xbox",
-      "data": "Fri, 04 Dec 2026 17:00:00 +0000",
-      "imagem": ""
-    },
-    {
       "titulo": "Marvel’s Wolverine December update out today, brings expanded combat options, Permadeath mode, and more",
       "link": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/",
       "resumo": "Hey everyone! We just dropped a fresh update for Marvel’s Wolverine that brings exciting features to the game, including a new Suit, Nightmare Trials, The Death of Wolverine mode, expanded combat updates, and Quality-of-Life improvements. These inclusions follow recent updates to Senses based on pla",
@@ -660,57 +705,12 @@
       "imagem": ""
     },
     {
-      "titulo": "Beneath the Misty Canals: Where Winds Meet’s Biggest Expansion Jiangnan Arrives December 25",
-      "link": "https://news.xbox.com/en-us/2026/12/04/where-winds-meets-biggest-expansion-jiangnan-arrives-december-25/",
-      "resumo": "<p>Launching globally for free on December 25 (UTC), the Jiangnan expansion isn’t just another region on the map. Beneath drifting mist and lantern-lit bridges, it looks like a painted dream &#8211; until steel flashes in the rain. As the game’s largest expansion since launch, Jiangnan breaks new gr",
-      "fonte": "Xbox Wire",
-      "categoria": "Xbox",
-      "data": "Fri, 04 Dec 2026 16:00:00 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "Saros: how Rahul Kohli and Housemarque brought Arjun Devraj to life",
-      "link": "https://blog.playstation.com/2026/12/04/saros-how-rahul-kohli-and-housemarque-brought-arjun-devraj-to-life/",
-      "resumo": "Saros initially presents Arjun Devraj as a familiar action hero: gruff, capable, determined and ready to fight his way across a mysterious planet. That image slowly fractures as players discover his reasons for coming to the planet aren’t as clear cut as they first appear. Across almost three years ",
-      "fonte": "PlayStation Blog",
-      "categoria": "PlayStation",
-      "data": "Fri, 04 Dec 2026 15:00:17 +0000",
-      "imagem": "https://blog.playstation.com/uploads/2026/12/159c9a7517a17ff9c3b904de63445cef9cb5a3c2.mp4"
-    },
-    {
-      "titulo": "Next Week on XBOX: New Games for December 7 to 11",
-      "link": "https://news.xbox.com/en-us/2026/12/04/next-week-on-xbox-new-games-for-december-7-to-11/",
-      "resumo": "<p>Welcome to Next Week on XBOX! In this weekly feature we cover all the games coming soon to XBOX Series X&#124;S, XBOX One, XBOX on PC, and Game Pass! Get more details on these upcoming games below and click their profiles for further info (release dates subject to change). Let’s jump in! Attack o",
-      "fonte": "Xbox Wire",
-      "categoria": "Xbox",
-      "data": "Fri, 04 Dec 2026 15:00:00 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "Double Trouble: How Elta: Defy All Gods Brings Companion Action to Metroidvania",
-      "link": "https://news.xbox.com/en-us/2026/12/04/elta-defy-all-gods-brings-companion-action-to-metroidvania/",
-      "resumo": "<p>What could tie flowing melee combat, tight platforming and Metroidvania-inspired navigation together? The easy answer is Elta: Defy All Gods, our new action-platformer slated for release on February 2, 2027. Or, more precisely, a single but crucial element of it: the dragon companion that will ac",
-      "fonte": "Xbox Wire",
-      "categoria": "Xbox",
-      "data": "Fri, 04 Dec 2026 14:00:00 +0000",
-      "imagem": ""
-    },
-    {
       "titulo": "Open Cloud Auth Now Available on Inventory API",
       "link": "https://devforum.roblox.com/t/open-cloud-auth-now-available-on-inventory-api/5014767",
       "resumo": "<aside class=\"quote no-group\">\n<blockquote>\n<h1>Key Takeaways</h1>\n<p>You can now use Open Cloud API key authentication to access the Inventory API.</p>\n</blockquote>\n</aside>\n<hr />\n<p>Hi Creators,</p>\n<p>If you’re not using <a href=\"https://create.roblox.com/docs/cloud/reference/domains/inventory\"",
       "fonte": "Roblox - Anúncios",
       "categoria": "Roblox",
       "data": "Fri, 04 Dec 2026 00:08:31 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "[Studio Beta] Fitting Maps: Keep Your Layered Clothing's Shape on Every Body",
-      "link": "https://devforum.roblox.com/t/studio-beta-fitting-maps-keep-your-layered-clothings-shape-on-every-body/5014752",
-      "resumo": "<aside class=\"quote no-group\">\n<blockquote>\n<h3>Key Takeaways</h3>\n<p>Fitting Maps are now in Studio Beta. They let you keep stiff parts of layered clothing, like hat brims and collars, rigid on every avatar body.</p>\n<p>In Studio, go to **File &gt; Beta Features** and enable <strong>Layered Clothin",
-      "fonte": "Roblox - Anúncios",
-      "categoria": "Roblox",
-      "data": "Fri, 04 Dec 2026 00:00:10 +0000",
       "imagem": ""
     },
     {
