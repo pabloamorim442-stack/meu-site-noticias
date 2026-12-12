@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "11/12/2026 às 13:04",
+  "atualizado_em": "12/12/2026 às 09:01",
   "total": 80,
   "noticias": [
     {
@@ -54,24 +54,6 @@
       "fonte": "Roblox - Anúncios",
       "categoria": "Roblox",
       "data": "Wed, 09 Dec 2026 21:34:16 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "[Beta] Let Players Join Friends in Reserved Servers",
-      "link": "https://devforum.roblox.com/t/beta-let-players-join-friends-in-reserved-servers/5025081",
-      "resumo": "<blockquote>\n<h3>Key Takeaways</h3>\n<p>You can now sign up to try out friend joining to reserved servers. Starting December 14, 2026, players can join their friends directly on reserved servers in the places you enroll, and those joins count toward intentional co-play.</p>\n<p>Sign up <a href=\"https:",
-      "fonte": "Roblox - Anúncios",
-      "categoria": "Roblox",
-      "data": "Wed, 09 Dec 2026 21:08:55 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "[Studio Beta] UIBlur",
-      "link": "https://devforum.roblox.com/t/studio-beta-uiblur/5025072",
-      "resumo": "<blockquote>\n<h3><strong>Key Takeaways</strong></h3>\n<p><code>UIBlur</code> is a new UI component that blurs everything behind its parent <code>GuiObject</code>, so you can build frosted-glass panels, focused menus, and button effects without workarounds. Enable it via <strong>File &gt; Beta Feature",
-      "fonte": "Roblox - Anúncios",
-      "categoria": "Roblox",
-      "data": "Wed, 09 Dec 2026 21:02:26 +0000",
       "imagem": ""
     },
     {
@@ -138,39 +120,12 @@
       "imagem": ""
     },
     {
-      "titulo": "All The Game Awards 2026 Winners Revealed",
-      "link": "https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/",
-      "resumo": "<p class=\"wp-block-paragraph\">The 2026 Game Awards took place tonight, December 10, live from the Peacock Theater in Los Angeles, and while the show had <a href=\"https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/\">plenty of game reveals and new trailers</",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Tue, 17 Nov 2026 16:45:00 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/11/TGA-2026.jpg?w=300"
-    },
-    {
       "titulo": "Release Notes for 747",
       "link": "https://devforum.roblox.com/t/release-notes-for-747/4985911",
       "resumo": "<p>Hey creators! Studio 747 has landed… no pun intended related to the long-running 747 aircraft.</p>\n<p>Here’s the details…</p>\n<aside class=\"onebox allowlistedgeneric\">\n  <header class=\"source\">\n      <img alt=\"\" class=\"site-icon\" height=\"48\" src=\"https://devforum-uploads.s3.dualstack.us-east-2.am",
       "fonte": "Roblox - Atualizações",
       "categoria": "Roblox",
       "data": "Tue, 10 Nov 2026 18:52:46 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "[Studio Beta] High-Fidelity Motion: Leveling Up Roblox Character Movement",
-      "link": "https://devforum.roblox.com/t/studio-beta-high-fidelity-motion-leveling-up-roblox-character-movement/5023799",
-      "resumo": "<aside class=\"quote no-group\">\n<blockquote>\n<h3>Key Takeaways</h3>\n<p>High-Fidelity Motion is now in Studio Beta. This opt-in system gives characters grounded, natural movement and is built with Motion Matching, Root Motion, and more than 150 new animations.</p>\n<p>Enable the CCL beta, then go to <s",
-      "fonte": "Roblox - Anúncios",
-      "categoria": "Roblox",
-      "data": "Tue, 08 Dec 2026 21:45:04 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "[Studio Beta] Draft Status: Keep Building With Fewer Interruptions",
-      "link": "https://devforum.roblox.com/t/studio-beta-draft-status-keep-building-with-fewer-interruptions/5023769",
-      "resumo": "<blockquote>\n<h3>Key Takeaways</h3>\n<p>Draft status is now in beta for assets you upload in Studio. You get feedback on every upload, and when our systems detect a potential minor violation, your team will get a warning so you can fix it rather than stopping your work. You control when your assets g",
-      "fonte": "Roblox - Anúncios",
-      "categoria": "Roblox",
-      "data": "Tue, 08 Dec 2026 21:20:12 +0000",
       "imagem": ""
     },
     {
@@ -183,30 +138,12 @@
       "imagem": "https://blog.playstation.com/uploads/2048/12/89d5c0186a9e5b1db04d4304db324e853ca967b1.mp4"
     },
     {
-      "titulo": "[Early Access Program] Build Motion Controls with the Input Action System",
-      "link": "https://devforum.roblox.com/t/early-access-program-build-motion-controls-with-the-input-action-system/5023613",
-      "resumo": "<aside class=\"quote no-group\">\n<blockquote>\n<h3>Key Takeaways</h3>\n<p>Motion sensor input is now available as an Early Access Program, so you can build tilt-to-steer, gyro aiming, and gesture controls that work across mobile devices and supported gamepads using the Input Action System.</p>\n<p><a hre",
-      "fonte": "Roblox - Anúncios",
-      "categoria": "Roblox",
-      "data": "Tue, 08 Dec 2026 19:00:05 +0000",
-      "imagem": ""
-    },
-    {
       "titulo": "Team Fortress 2 Update Released",
       "link": "https://store.steampowered.com/news/298076/",
       "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security fixes for Mann vs. Machine<br /></ul>",
       "fonte": "Steam News",
       "categoria": "Steam",
       "data": "Tue, 08 Dec 2026 16:34:00 -0800",
-      "imagem": ""
-    },
-    {
-      "titulo": "Relive your year of gaming with PlayStation Wrap-Up 2026, available starting this week",
-      "link": "https://blog.playstation.com/2026/12/08/relive-your-year-of-gaming-with-playstation-wrap-up-2026-available-starting-this-week/",
-      "resumo": "What a year for video games! 2026 has been packed with awesome releases like Marvel’s Wolverine, Saros, MARVEL Tōkon: Fighting Souls, Resident Evil Requiem, Control Resonant, and of course, Grand Theft Auto VI, among many others.&#160; To celebrate and look back at the year, we’re launching PlayStat",
-      "fonte": "PlayStation Blog",
-      "categoria": "PlayStation",
-      "data": "Tue, 08 Dec 2026 16:00:04 +0000",
       "imagem": ""
     },
     {
@@ -219,30 +156,12 @@
       "imagem": ""
     },
     {
-      "titulo": "Announcing Nickelodeon Cozy Adventures, coming to PS5 Spring 2027",
-      "link": "https://blog.playstation.com/2026/12/08/announcing-nickelodeon-cozy-adventures-coming-to-ps5-spring-2027/",
-      "resumo": "Have you ever wanted to hang out with Nickelodeon characters from iconic franchises including SpongeBob, Avatar the Last Airbender, TMNT, and Garfield? Well, that’s what Nickelodeon Cozy Adventures is all about! A bright, colorful and cozy journey awaits, where you and your favorite Nickelodeon char",
-      "fonte": "PlayStation Blog",
-      "categoria": "PlayStation",
-      "data": "Tue, 08 Dec 2026 13:30:15 +0000",
-      "imagem": ""
-    },
-    {
       "titulo": "Release Notes for 749",
       "link": "https://devforum.roblox.com/t/release-notes-for-749/5011481",
       "resumo": "<p>Howdy! I hope you all are having a great Tuesday. Here are the release notes:</p>\n<ul>\n<li>Version 749: <a href=\"https://create.roblox.com/docs/release-notes/release-notes-749\">Introduced in version 749</a></li>\n<li>Weekly update: <a href=\"https://create.roblox.com/docs/updates/2026-11-30\">Week o",
       "fonte": "Roblox - Atualizações",
       "categoria": "Roblox",
       "data": "Tue, 01 Dec 2026 18:59:07 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "Team Fortress 2 Update Released",
-      "link": "https://store.steampowered.com/news/289185/",
-      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Fixed smoke effect regression for Le Sapeur<br /><li>Updated the Chief Executor, V",
-      "fonte": "Steam News",
-      "categoria": "Steam",
-      "data": "Thu, 29 Oct 2026 13:29:00 -0700",
       "imagem": ""
     },
     {
@@ -279,15 +198,6 @@
       "fonte": "Roblox - Anúncios",
       "categoria": "Roblox",
       "data": "Thu, 10 Dec 2026 21:30:24 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "Return to Arrakis with Microsoft Flight Simulator 2024 Dune Ornithopter Expansion",
-      "link": "https://news.xbox.com/en-us/2026/12/10/return-to-arrakis-with-microsoft-flight-simulator-2024-dune-ornithopter-expansion/",
-      "resumo": "<p>The post <a href=\"https://news.xbox.com/en-us/2026/12/10/return-to-arrakis-with-microsoft-flight-simulator-2024-dune-ornithopter-expansion/\">Return to Arrakis with Microsoft Flight Simulator 2024 Dune Ornithopter Expansion</a> appeared first on <a href=\"https://news.xbox.com/en-us\">XBOX Wire</a>.",
-      "fonte": "Xbox Wire",
-      "categoria": "Xbox",
-      "data": "Thu, 10 Dec 2026 21:30:00 +0000",
       "imagem": ""
     },
     {
@@ -336,6 +246,78 @@
       "imagem": ""
     },
     {
+      "titulo": "“Joguei o roteiro em uma rodovia do Texas”: Ethan Hawke ainda se arrepende de ter recusado um dos maiores sucessos de bilheteria dos anos 90",
+      "link": "https://br.ign.com/ethan-hawke/158378/joguei-o-roteiro-em-uma-rodovia-do-texas-ethan-hawke-ainda-se-arrepende-de-ter-recusado-um-dos-maior",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/captura-de-tela-2026-12-10-174836_ueum.640.png\" vspace=\"5\" width=\"120\" />\nO ator não gostou do roteiro do filme que se tornou um dos maiores sucessos de bilheteria dos anos 90",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Sat, 12 Dec 2026 09:00:29 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/captura-de-tela-2026-12-10-174836_ueum.png"
+    },
+    {
+      "titulo": "Injustice 3 Character Roster Revealed",
+      "link": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
+      "resumo": "<p><strong>Including DLC and rumoured characters.</strong></p><p></p><p>Following a leak, Ed Boon and the team at NetherRealm Studios yesterday officially announced <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/injustice-3\">Injustice 3</a> would be coming to Switch 2 and other system",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Sat, 12 Dec 2026 06:30:00 GMT",
+      "imagem": "https://images.nintendolife.com/61a6df59ac074/large.jpg"
+    },
+    {
+      "titulo": "Star Wars: Knights Of The Old Republic Remake Is Still A Legends Story",
+      "link": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-is-still-a-legends-story",
+      "resumo": "<p><strong>But the approach is to make it a \"believable myth\" in canon.</strong></p><p>In case you missed yesterday's big news, BioWare's classic RPG <a href=\"https://www.nintendolife.com/games/switch-eshop/star_wars_knights_of_the_old_republic\">STAR WARS: Knights of the Old Republic</a> is getting ",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Sat, 12 Dec 2026 05:30:00 GMT",
+      "imagem": "https://images.nintendolife.com/c264a6171da95/large.jpg"
+    },
+    {
+      "titulo": "007 First Light Unveils Free DLC, First '00 Mission' And Surpasses Five Million Sales",
+      "link": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
+      "resumo": "<p><strong>Bond's mission gets underway on Switch 2 next March.</strong></p><p>IO Interactive hasn't slowed down since the launch of the <em>excellent</em> <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/007-first-light\">007 First Light</a>, with regular game updates and free content.<",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Sat, 12 Dec 2026 04:30:00 GMT",
+      "imagem": "https://images.nintendolife.com/2ab92b6b145bb/large.jpg"
+    },
+    {
+      "titulo": "The music of Until Dawn 2: composer revealed, soundtrack detailed",
+      "link": "https://blog.playstation.com/2026/12/11/the-music-of-until-dawn-2-composer-revealed-soundtrack-detailed/",
+      "resumo": "Today’s Until Dawn 2 Live showcase at Alamo Drafthouse offered a closer look at the haunting paradise of Akishima Island, with new gameplay, a panel with the cast and more. If you missed the livestream, the full replay is below: The showcase opened with the debut of the game’s title track “Your Eyes",
+      "fonte": "PlayStation Blog",
+      "categoria": "PlayStation",
+      "data": "Sat, 12 Dec 2026 04:08:37 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Eleito o melhor Jogo de RPG de 2026! The Blood of Dawnwalker para PS5 surge 41% mais barato no 12.12 do Mercado Livre",
+      "link": "https://br.ign.com/descontos/158475/eleito-o-melhor-jogo-de-rpg-de-2026-the-blood-of-dawnwalker-para-ps5-surge-41-mais-barato-no-1212-do",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/blogroll/default/blood-of-dawnwalker-blogroll-1787958821369_382p.640.jpg\" vspace=\"5\" width=\"120\" />Vencedor de Melhor RPG no The Game Awards, o dark fantasy da Rebel Wolves aparece com 41% de desconto no 12.12 do Mercado Livre. Con",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Sat, 12 Dec 2026 03:40:35 +0000",
+      "imagem": "https://sm.ign.com/ign_br/blogroll/default/blood-of-dawnwalker-blogroll-1787958821369_382p.jpg"
+    },
+    {
+      "titulo": "Monitor Gamer no 12.12! Modelo LG Ultragear de 27\" com 144Hz fica menos de R$600 no Mercado Livre",
+      "link": "https://br.ign.com/descontos/158474/monitor-gamer-no-1212-modelo-lg-ultragear-de-27-com-144hz-fica-menos-de-r600-no-mercado-livre",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/ign-3_f5bn.640.jpg\" vspace=\"5\" width=\"120\" />O LG UltraGear 27G411B reúne tela IPS Full HD de 27\", 144Hz nativo e 1ms (MBR) por menos de R$ 600. Veja as especificações oficiais e clique para conferir a oferta do ",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Sat, 12 Dec 2026 03:25:14 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/ign-3_f5bn.jpg"
+    },
+    {
+      "titulo": "Zombie Games Are So Back",
+      "link": "https://www.gamespot.com/articles/zombie-games-2027/",
+      "resumo": "<p class=\"wp-block-paragraph\">I've said it many times in my writing career: I'll never grow bored of zombie games. Give me a new Left 4 Dead-like or a sprawling post-apocalypse like State of Decay or Days Gone annually, and I'll dive into each of them with the zeal of a kid on Christmas. That's why ",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Sat, 12 Dec 2026 00:24:52 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_1c475ca2365d8feb85c8fafe30c22589e94cfbea.1920x1080.jpg?w=300"
+    },
+    {
       "titulo": "Team Fortress 2 Update Released",
       "link": "https://store.steampowered.com/news/293917/",
       "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security and stability improvements<br /></ul>",
@@ -354,13 +336,301 @@
       "imagem": ""
     },
     {
-      "titulo": "Apesar do remake, história de Knights of the Old Republic ainda faz parte de Star Wars Legends",
-      "link": "https://br.ign.com/star-wars-knights-of-the-old-republic-1/158456/apesar-do-remake-historia-de-knights-of-the-old-republic-ainda-faz-parte-de-star-wars-legends",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/news/k/knights-of/knights-of-the-old-republics-story-remains-part-of-star-wars_japr.640.jpg\" vspace=\"5\" width=\"120\" />\n“Assim como o original, o remake é uma história do universo Legends, mas isso não significa que a história não s",
+      "titulo": "Com Mega Greninja ex na coleção, display de Pokémon TCG Chaos Rising tem mais de R$ 330 de desconto com cupom no Esquenta 12.12 da Amazon",
+      "link": "https://br.ign.com/descontos/158469/com-mega-greninja-ex-na-colecao-display-de-pokemon-tcg-chaos-rising-tem-mais-de-r-330-de-desconto-co",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/esquenta-1212-display-de-pokemon-tcg-chaos-rising-com-36-boo_tgwh.640.jpg\" vspace=\"5\" width=\"120\" />\nCaixa em inglês da fase Mega Evolution traz pacotes com dez cartas, Energia Básica e código para o TCG Live",
       "fonte": "IGN Brasil",
       "categoria": "Geral",
-      "data": "Fri, 11 Dec 2026 12:48:10 +0000",
-      "imagem": "https://sm.ign.com/ign_br/news/k/knights-of/knights-of-the-old-republics-story-remains-part-of-star-wars_japr.jpg"
+      "data": "Fri, 11 Dec 2026 23:30:24 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/esquenta-1212-display-de-pokemon-tcg-chaos-rising-com-36-boo_tgwh.jpg"
+    },
+    {
+      "titulo": "Weekly Recap: December 7 - December 11, 2026",
+      "link": "https://devforum.roblox.com/t/weekly-recap-december-7-december-11-2026/5027988",
+      "resumo": "<blockquote>\n<h3>Key Takeaways</h3>\n<p>Studio expanded its beta lineup with Character Controller object interactions, High-Fidelity Motion, Draft Status, and UIBlur, while also opening testing opportunities for native 2D tools, motion controls, and richer materials. Creators should also review the u",
+      "fonte": "Roblox - Anúncios",
+      "categoria": "Roblox",
+      "data": "Fri, 11 Dec 2026 23:00:15 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "God of War Ragnarök para PS5 está com 61% de desconto no Esquenta 12.12 da Amazon",
+      "link": "https://br.ign.com/descontos/158468/god-of-war-ragnarok-para-ps5-esta-com-61-de-desconto-no-esquenta-1212-da-amazon",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/kratos-e-atreus-contra-o-fim-do-mundo-god-of-war-ragnarok-pa_m3vu.640.jpg\" vspace=\"5\" width=\"120\" />\nJogo do Santa Monica Studio traz Machado Leviatã, Lâminas do Caos e viagem pelos Nove Reinos nórdicos em um clá",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Fri, 11 Dec 2026 22:30:22 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/kratos-e-atreus-contra-o-fim-do-mundo-god-of-war-ragnarok-pa_m3vu.jpg"
+    },
+    {
+      "titulo": "Sunsetting ProductId in GetProductInfoAsync()",
+      "link": "https://devforum.roblox.com/t/sunsetting-productid-in-getproductinfoasync/5027794",
+      "resumo": "<aside class=\"quote no-group\">\n<blockquote>\n<p>Key Takeaways</p>\n<p>Starting January 21, 2027, <code>MarketplaceService:GetProductInfoAsync()</code> stops populating <code>ProductId</code> for assets and game passes. If your game reads it, use the asset ID or game pass ID you passed into the call in",
+      "fonte": "Roblox - Anúncios",
+      "categoria": "Roblox",
+      "data": "Fri, 11 Dec 2026 22:30:09 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "New Visual Audio Debugging Tools in Studio",
+      "link": "https://devforum.roblox.com/t/new-visual-audio-debugging-tools-in-studio/5027755",
+      "resumo": "<blockquote>\n<h3>Key Takeaways</h3>\n<p>New plugins Audio Viewport Visualizations and Audio Activity Monitor show where every audio source sits, its range and volume, and list all playing audio for debugging.</p>\n<p>Find them under Visualization Modes &gt; Audio and Window &gt; Audio.</p>\n</blockquot",
+      "fonte": "Roblox - Anúncios",
+      "categoria": "Roblox",
+      "data": "Fri, 11 Dec 2026 21:52:51 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Esquenta 12.12: DualSense Midnight Black tem mais de R$ 140 de desconto na Amazon e é presentaço de Natal",
+      "link": "https://br.ign.com/descontos/158467/esquenta-1212-dualsense-midnight-black-tem-mais-de-r-140-de-desconto-na-amazon-e-e-presentaco-de-nat",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/para-jogar-acompanhado-no-ps5-dualsense-midnight-black-fica_fjtb.640.jpg\" vspace=\"5\" width=\"120\" />\nControle oficial do console traz microfone integrado, entrada para headset e botão Criar para gravar as jogadas",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Fri, 11 Dec 2026 21:43:15 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/para-jogar-acompanhado-no-ps5-dualsense-midnight-black-fica_fjtb.jpg"
+    },
+    {
+      "titulo": "Mega Man Dual Override retorna com união perfeita entre nostalgia e modernidade",
+      "link": "https://br.ign.com/mega-man-dual-override/158466/mega-man-dual-override-retorna-com-uniao-perfeita-entre-nostalgia-e-modernidade",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/mm_z9g2.640.jpg\" vspace=\"5\" width=\"120\" />\nO retorno de um dos robôs mais amados dos videogames",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Fri, 11 Dec 2026 20:47:54 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/mm_z9g2.jpg"
+    },
+    {
+      "titulo": "Brave the Flooded Banks of the Tigris in Gallipoli’s new Hanna Expedition",
+      "link": "https://news.xbox.com/en-us/2026/12/11/brave-the-flooded-banks-of-the-tigris-in-gallipolis-new-hanna-expedition/",
+      "resumo": "<p>On December 3, Gallipoli got its biggest update since launch. The Hanna Expedition is free for everyone who owns the game on XBOX Series X&#124;S and PC, and it moves the fighting away from the beaches and ravines of the Dardanelles to somewhere far less forgiving: the waterlogged marshes along t",
+      "fonte": "Xbox Wire",
+      "categoria": "Xbox",
+      "data": "Fri, 11 Dec 2026 20:30:00 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "[Early Access] Build Richer, More Believable Materials: Coat, Occlusion, and New Surface Controls",
+      "link": "https://devforum.roblox.com/t/early-access-build-richer-more-believable-materials-coat-occlusion-and-new-surface-controls/5027583",
+      "resumo": "<blockquote>\n<h3>Key Takeaways</h3>\n<p>Coat, Occlusion, and new surface controls for <code>SurfaceAppearance</code> are now in Early Access. Add a glossy top layer, bring out depth in seams, and tune finishes without re-uploading textures.</p>\n<p>Apply now to our <a href=\"https://survey.roblox.com/j",
+      "fonte": "Roblox - Anúncios",
+      "categoria": "Roblox",
+      "data": "Fri, 11 Dec 2026 19:25:18 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "BioShock Movie Is Not A Cash Grab, Boss Says",
+      "link": "https://www.gamespot.com/articles/bioshock-movie-is-not-a-cash-grab-boss-says/",
+      "resumo": "<p class=\"wp-block-paragraph\">BioShock series boss Rod Fergusson has provided an update on the long-in-development BioShock movie at Netflix, saying it's not a cash grab. </p>\n\n\n\n<p class=\"wp-block-paragraph\">Speaking to <a href=\"https://variety.com/2026/gaming/news/bioshock-memento-mori-details-net",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Fri, 11 Dec 2026 19:12:41 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/bioshockmovie.png?w=300"
+    },
+    {
+      "titulo": "TMNT Shine Under Asphalt’s Spotlight",
+      "link": "https://news.xbox.com/en-us/2026/12/11/tmnt-shine-under-asphalts-spotlight/",
+      "resumo": "<p>Why one slice is never enough Teenage Mutant Ninja Turtles are about to hit the Asphalt next season, as a brand-new collaboration arrives to Asphalt Legends. We&#8217;re rolling out the red carpet for the Turtles, with Turtle inspired decals, a new Spotlight Event, and a dedicated game mode to ke",
+      "fonte": "Xbox Wire",
+      "categoria": "Xbox",
+      "data": "Fri, 11 Dec 2026 18:30:00 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "The BioShock Memento Mori Trailer Was Supposed To Confuse You, Dev Says",
+      "link": "https://www.gamespot.com/articles/the-bioshock-memento-mori-trailer-was-supposed-to-confuse-you-dev-says/",
+      "resumo": "<p class=\"wp-block-paragraph\">One of the <a href=\"https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/\">big reveals from The Game Awards</a> was the first trailer for the next BioShock game, <a href=\"https://www.gamespot.com/articles/bioshock-memento-mori-a",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Fri, 11 Dec 2026 18:25:36 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/mementomori-Large.jpeg?w=300"
+    },
+    {
+      "titulo": "Introducing Roblox Archives (.rbx)",
+      "link": "https://devforum.roblox.com/t/introducing-roblox-archives-rbx/5027517",
+      "resumo": "<aside class=\"quote no-group\">\n<blockquote>\n<h3>Key Takeaways</h3>\n<p>We’re introducing Roblox Archives (<code>.rbx</code>), a new file format designed to make Roblox content easier to work with and build tools around. Starting today, we’re giving creators early access to the new format through loca",
+      "fonte": "Roblox - Anúncios",
+      "categoria": "Roblox",
+      "data": "Fri, 11 Dec 2026 18:19:37 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "God Bless The Ring, Tifa Is Bringing Ehrgeiz Back In Street Fighter 6",
+      "link": "https://www.gamespot.com/articles/god-bless-the-ring-tifa-is-bringing-ehrgeiz-back-in-street-fighter-6/",
+      "resumo": "<p class=\"wp-block-paragraph\">Capcom--<a href=\"https://www.gamespot.com/articles/capcom-got-13-nominations-at-the-game-awards-and-somehow-won-absolutely-nothing/\">when it wasn't busy not winning</a>--dropped a new <a href=\"https://www.gamespot.com/games/street-fighter-6/\">Street Fighter 6</a> traile",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Fri, 11 Dec 2026 18:09:24 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Tifa-SF6.jpg?w=300"
+    },
+    {
+      "titulo": "Impressions: Pokémon Pokopia's Dazzling Decorations Has Turned Me Into A Diva",
+      "link": "https://www.nintendolife.com/features/impressions-pokemon-pokopias-dazzling-decorations-has-turned-me-into-a-diva",
+      "resumo": "<p><strong>Foretress to impress.</strong></p><p>You know you're too deep into <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/pokemon-pokopia\">Pokopia</a>'s Dazzling Decorations when you're stressing about what colour top hat to give Hitmonchan, or whether to put a ribbon on Turtwig's ",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Fri, 11 Dec 2026 18:00:00 GMT",
+      "imagem": "https://images.nintendolife.com/67e152578d869/large.jpg"
+    },
+    {
+      "titulo": "How Community Tournaments Inspired Super Animal Royale’s Competitive Mode",
+      "link": "https://news.xbox.com/en-us/2026/12/11/how-community-tournaments-inspired-super-animal-royale/",
+      "resumo": "<p>Over the years, the Super Animal Royale community has constantly surprised us with how it somehow balances wholesome friendliness with crazy levels of competitive skill. It’s been an ongoing design challenge to nurture both, and last year we gave the social side of our community a new home with t",
+      "fonte": "Xbox Wire",
+      "categoria": "Xbox",
+      "data": "Fri, 11 Dec 2026 18:00:00 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Share of the Week: Grand Theft Auto VI",
+      "link": "https://blog.playstation.com/2026/12/11/share-of-the-week-grand-theft-auto-vi/",
+      "resumo": "Last week, we asked you explore Grand Theft Auto VI and share your best moment using #PSshare #PSBlog for a chance to be featured. Here are this week’s highlights: SheikhSadi80 shared Lucia and Jason at a yacht party Photomode_Raro shared Jason and Lucia riding away on a motorcycle adambomb2mk share",
+      "fonte": "PlayStation Blog",
+      "categoria": "PlayStation",
+      "data": "Fri, 11 Dec 2026 17:00:32 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Inside ARK: Survival Ascended’s 2026 and Beyond",
+      "link": "https://news.xbox.com/en-us/2026/12/11/ark-survival-ascended-2026-and-beyond/",
+      "resumo": "<p>The end of the year always makes me curious about the stories you take away from ARK. Maybe it’s the rare tame you finally brought home, a voyage that went spectacularly off course, or the night your tribe logged on for a quick task and somehow stayed until you heard Gareth Coker’s sunrise transi",
+      "fonte": "Xbox Wire",
+      "categoria": "Xbox",
+      "data": "Fri, 11 Dec 2026 17:00:00 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "The Best Mobile Games Of 2026 For iOS And Android",
+      "link": "https://www.gamespot.com/articles/the-best-mobile-games-of-2026-for-ios-and-android/",
+      "resumo": "<p class=\"wp-block-paragraph\">Mobile games are denigrated by some due to some bad apples--those inundated with timers, ads, currencies, and push notifications that all care about you as a <em>user</em> rather than as a <em>player</em>. The very best are quite different, in some cases packaging the s",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Fri, 11 Dec 2026 17:00:00 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/GS-Best-Mobiles-Games-2026.jpg?w=300"
+    },
+    {
+      "titulo": "\"Ela tem a capacidade de, às vezes, ser um pouco cruel\": como a CD Projekt Red fez a Ciri diferente do Geralt em The Witcher 4",
+      "link": "https://br.ign.com/the-witcher-4-1/158463/ela-tem-a-capacidade-de-as-vezes-ser-um-pouco-cruel-como-a-cd-projekt-red-fez-a-ciri-diferente-do-ge",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/interview/c/cd-projekt/cd-projekt-red-on-making-the-witcher-4s-ciri-distinct-from-g_czzm.640.jpg\" vspace=\"5\" width=\"120\" />A grande entrevista sobre The Witcher 4 aborda a fundo Ciri, a narrativa, o design de missões e Lady Gaga\n<p",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Fri, 11 Dec 2026 16:59:28 +0000",
+      "imagem": "https://sm.ign.com/ign_br/interview/c/cd-projekt/cd-projekt-red-on-making-the-witcher-4s-ciri-distinct-from-g_czzm.jpg"
+    },
+    {
+      "titulo": "Don’t Expect Future Remedy Games To Follow Control Resonant’s New Direction",
+      "link": "https://www.gamespot.com/articles/dont-expect-future-remedy-games-to-follow-control-resonants-new-direction/",
+      "resumo": "<p class=\"wp-block-paragraph\">From neo-noir detective stories to time-breaking action, Remedy Entertainment has never been afraid to change gears between projects. With its two Control games, the studio shifted from a slow-burn mystery full of gunplay to faster, melee-driven action and larger-scale ",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Fri, 11 Dec 2026 16:43:51 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/09/Control-Resonant-1.jpg?w=300"
+    },
+    {
+      "titulo": "The Duskbloods Is Getting A Switch 2 Console, And It Looks Incredible",
+      "link": "https://www.gamespot.com/articles/the-duskbloods-is-getting-switch-2-console-and-it-looks-incredible/",
+      "resumo": "<p class=\"wp-block-paragraph\">In addition to revealing the release date for the Switch 2-exclusive The Duskbloods, Nintendo has announced a limited-edition console--and it looks  pretty great.</p>\n\n\n\n<p class=\"wp-block-paragraph\">The system and dock feature designs based on the game, including a blo",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Fri, 11 Dec 2026 16:21:07 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/SwitchDuskBloods.png?w=300"
+    },
+    {
+      "titulo": "Kingdom Hearts 4 Teased Final Fantasy’s Return Before Vincent Rose From The Dead",
+      "link": "https://www.gamespot.com/articles/kingdom-hearts-4-teased-final-fantasys-return-before-vincent-rose-from-the-dead/",
+      "resumo": "<p class=\"wp-block-paragraph\">The Game Awards threw a lot of <a href=\"https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/\">news and world premiere announcements</a> at the gaming industry last night, with over 60 games taking the stage at some point during",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Fri, 11 Dec 2026 16:11:19 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/KH4_TGA_4K_3.jpg?w=300"
+    },
+    {
+      "titulo": "McAfee Total Protection Plus oferece antivírus e VPN com desconto no plano para 5 dispositivos",
+      "link": "https://br.ign.com/descontos/158465/mcafee-total-protection-plus-oferece-antivirus-e-vpn-com-desconto-no-plano-para-5-dispositivos",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/shutterstock-2756094755_zdph.640.jpg\" vspace=\"5\" width=\"120\" />\nConheça os recursos do McAfee Total Protection Plus, que combina antivírus, VPN, gerenciador de senhas e monitoramento de identidade para reforçar s",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Fri, 11 Dec 2026 16:03:29 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/shutterstock-2756094755_zdph.jpg"
+    },
+    {
+      "titulo": "Team Fortress 2 Update Released",
+      "link": "https://store.steampowered.com/news/298873/",
+      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security and stability improvements<br /><li>Updated the Celestial Aegis, Celestia",
+      "fonte": "Steam News",
+      "categoria": "Steam",
+      "data": "Fri, 11 Dec 2026 15:29:00 -0800",
+      "imagem": ""
+    },
+    {
+      "titulo": "Esquenta 12.12: mouse sem fio da HyperX fica abaixo de R$ 400 em oferta-relâmpago na Amazon",
+      "link": "https://br.ign.com/descontos/158462/esquenta-1212-mouse-sem-fio-da-hyperx-fica-abaixo-de-r-400-em-oferta-relampago-na-amazon",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_7kzu.640.jpg\" vspace=\"5\" width=\"120\" />\nO HyperX Pulsefire Haste 2 é um mouse gamer sem fio e ultraleve, desenvolvido para oferecer agilidade e precisão",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Fri, 11 Dec 2026 15:28:51 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/apresentacao-proposta-comercial-basica-e-simples-em-tons-de_7kzu.jpg"
+    },
+    {
+      "titulo": "Why The Witcher 4 Has Lady Gaga In A Major Role",
+      "link": "https://www.gamespot.com/articles/why-the-witcher-4-has-lady-gaga-in-a-major-role/",
+      "resumo": "<p class=\"wp-block-paragraph\">One of the big reveals at The Game Awards was that Lady Gaga, Travis Fimmel, and Matthew Lewis have roles in the highly anticipated role-playing game <a href=\"https://www.gamespot.com/gallery/the-witcher-4-release-date-trailer-news/2900-5228/\">The Witcher 4</a>. The gam",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Fri, 11 Dec 2026 15:18:54 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/witchergaga.png?w=300"
+    },
+    {
+      "titulo": "Next Week on XBOX: New Games for December 14 to 18",
+      "link": "https://news.xbox.com/en-us/2026/12/11/next-week-on-xbox-new-games-for-december-14-to-18/",
+      "resumo": "<p>Welcome to Next Week on XBOX! In this weekly feature we cover all the games coming soon to XBOX Series X&#124;S, XBOX One, XBOX on PC, and Game Pass! Get more details on these upcoming games below and click their profiles for further info (release dates subject to change). Let’s jump in! Sanitari",
+      "fonte": "Xbox Wire",
+      "categoria": "Xbox",
+      "data": "Fri, 11 Dec 2026 15:00:00 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Capcom Got 13 Nominations At The Game Awards And Somehow Won Absolutely Nothing",
+      "link": "https://www.gamespot.com/articles/capcom-got-13-nominations-at-the-game-awards-and-somehow-won-absolutely-nothing/",
+      "resumo": "<p class=\"wp-block-paragraph\">Capcom has had a phenomenal 2026, dropping several critical--and commercial--wins throughout the year. With Resident Evil Requiem, Onimusha: Way of the Sword, and Pragmata being just <em>some</em> of the company's big game releases for 2026, you'd expect it to at least ",
+      "fonte": "GameSpot",
+      "categoria": "Geral",
+      "data": "Fri, 11 Dec 2026 14:55:35 +0000",
+      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Requiem-Leon.jpg?w=300"
+    },
+    {
+      "titulo": "Gallery: The Golden Idol Saga Deluxe Physical Is Irresistable For Detective Fans",
+      "link": "https://www.nintendolife.com/news/2026/12/gallery-the-golden-idol-saga-deluxe-physical-is-irresistable-for-detective-fans",
+      "resumo": "<p><strong>Jot this one down.</strong></p><p>If you're a fan of detective games, then chances are you've played – or at least heard of – <a href=\"https://www.nintendolife.com/games/switch-eshop/case_of_the_golden_idol\">Case of the Golden Idol</a> and <a href=\"https://www.nintendolife.com/games/switc",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Fri, 11 Dec 2026 14:15:00 GMT",
+      "imagem": "https://images.nintendolife.com/8a4dc2651f509/large.jpg"
+    },
+    {
+      "titulo": "Tomb Raider: Legacy Of Atlantis Is Shaping Up To Be Much More Than A Simple Remake",
+      "link": "https://www.nintendolife.com/news/2026/12/tomb-raider-legacy-of-atlantis-is-shaping-up-to-be-much-more-than-a-simple-remake",
+      "resumo": "<p><strong>A Lara new content.</strong></p><p>We were already suitably excited to hear that <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/tomb-raider-legacy-of-atlantis\">Tomb Raider: Legacy of Atlantis</a> would also be coming to Switch 2 on <strong>12th Feb</strong>, but yesterday's",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Fri, 11 Dec 2026 13:30:00 GMT",
+      "imagem": "https://images.nintendolife.com/852ef68ca6eb2/large.jpg"
+    },
+    {
+      "titulo": "Poll: So, How Would You Rate The Game Awards 2026?",
+      "link": "https://www.nintendolife.com/features/poll-so-how-would-you-rate-the-game-awards-2026",
+      "resumo": "<p><strong>Game The Awards.</strong></p><p>This year's TGAs have come and gone and, as expected, Rockstar cleaned up at GeoffFest 2026.</p><p>In a bumper year for game releases, latecomer <a href=\"https://www.pushsquare.com/games/ps5/grand_theft_auto_6\">GTA 6</a> took home <a href=\"https://www.pushs",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Fri, 11 Dec 2026 13:15:00 GMT",
+      "imagem": "https://images.nintendolife.com/852c6aa9b9bb6/large.jpg"
+    },
+    {
+      "titulo": "\"Temu Leon\" - Resident Evil Fans Are Up In Arms Over Requiem's New Protagonist",
+      "link": "https://www.nintendolife.com/news/2026/12/temu-leon-resident-evil-fans-are-up-in-arms-over-requiems-new-protagonist",
+      "resumo": "<p><strong>\"We got Leon at home\".</strong></p><p>Though we were all expecting to see <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/resident-evil-veronica\">Resident Evil Veronica</a> at The Game Awards, Capcom surprised us with a trailer and release date for <a href=\"https://www.ninte",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Fri, 11 Dec 2026 13:00:00 GMT",
+      "imagem": "https://images.nintendolife.com/af944ccf1d87a/large.jpg"
     },
     {
       "titulo": "Chants Of Sennaar Dev Returns With More Language Puzzles In 'The Fall Of Sil Myrrha'",
@@ -372,15 +642,6 @@
       "imagem": "https://images.nintendolife.com/770444d089ff7/large.jpg"
     },
     {
-      "titulo": "Seguimos um NPC por 24 horas no GTA 6: até onde a IA realmente vai?",
-      "link": "https://br.ign.com/grand-theft-auto-vi/158376/seguimos-um-npc-por-24-horas-no-gta-6-ate-onde-a-ia-realmente-vai",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/imagem_ybf8.640.jpg\" vspace=\"5\" width=\"120\" />Entre rotinas tediosas e situações absurdas, a experiência reservou diversas surpresas\nAs ruas de Leonida fervilham de NPCs, mas será que eles levam vidas reais quand",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 11 Dec 2026 12:00:28 +0000",
-      "imagem": "https://sm.ign.com/ign_br/screenshot/default/imagem_ybf8.jpg"
-    },
-    {
       "titulo": "Resident Evil Fragments Tells Stories From The First Nine Mainline Games",
       "link": "https://www.nintendolife.com/news/2026/12/resident-evil-fragments-tells-stories-from-the-first-nine-mainline-games",
       "resumo": "<p><strong>A new animated anthology.</strong></p><p>Capcom has revealed <strong>Resident Evil Fragments</strong>, a new animated anthology that tells stories based on the first nine mainline games. Just so you're not confused, that doesn't mean RE 1-9, but rather RE 0-8.</p><p>All episodes have been",
@@ -390,151 +651,7 @@
       "imagem": "https://images.nintendolife.com/e870cd8e12d57/large.jpg"
     },
     {
-      "titulo": "Big Walk Developer Jake Strasser Accepts the Games for Impact Award at The Game Awards 2026",
-      "link": "https://br.ign.com/big-walk/158455/big-walk-developer-jake-strasser-accepts-the-games-for-impact-award-at-the-game-awards-2026",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/gallery/b/big-walk-d/big-walk-developer-jake-strasser-accepts-the-games-for-impac_5h43.640.jpg\" vspace=\"5\" width=\"120\" />",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 11 Dec 2026 11:54:21 +0000",
-      "imagem": "https://sm.ign.com/ign_br/gallery/b/big-walk-d/big-walk-developer-jake-strasser-accepts-the-games-for-impac_5h43.jpg"
-    },
-    {
-      "titulo": "Microsoft divulga comunicado em resposta ao discurso do desenvolvedor de Big Walk sobre boicote ao Xbox no The Game Awards",
-      "link": "https://br.ign.com/big-walk/158454/microsoft-divulga-comunicado-em-resposta-ao-discurso-do-desenvolvedor-de-big-walk-sobre-boicote-ao-x",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/news/m/microsoft-/microsoft-issues-statement-in-response-to-big-walk-devs-xbox_7ffn.640.jpg\" vspace=\"5\" width=\"120\" />\n“Levamos os direitos humanos a sério, inclusive no que diz respeito à forma como nossa tecnologia é utilizada em",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 11 Dec 2026 11:54:21 +0000",
-      "imagem": "https://sm.ign.com/ign_br/news/m/microsoft-/microsoft-issues-statement-in-response-to-big-walk-devs-xbox_7ffn.jpg"
-    },
-    {
-      "titulo": "Guide: Pokémon Pokopia Delibird's Gift Swap Event Guide, From White & Red Gift Boxes To Party Cake",
-      "link": "https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide",
-      "resumo": "<p><strong>A two-part limited-time event for the Holiday season.</strong></p><p>The <strong>Delibird's Gift Swap</strong> event <strong>runs from 11th December 2026 to 10th January 202</strong><strong>7</strong>, bringing some festive flare to Pokopia. And it's a two-parter.</p><p>Just like previous",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Fri, 11 Dec 2026 11:45:00 GMT",
-      "imagem": "https://images.nintendolife.com/dc2745e1b0a27/large.jpg"
-    },
-    {
-      "titulo": "Sea Of Stars Dev's Next Game Is A Nostalgic Throwback To N64 3D Adventures",
-      "link": "https://www.nintendolife.com/news/2026/12/sea-of-stars-devs-next-game-is-a-nostalgic-throwback-to-n64-3d-adventures",
-      "resumo": "<p><strong>Polygonal pleasantries.</strong></p><p>Nobody does throwbacks quite like Sabotage Studios. After taking us back to NES platforming with <a href=\"https://www.nintendolife.com/games/switch-eshop/messenger\">The Messenger</a> and SNES RPGs in <a href=\"https://www.nintendolife.com/games/ninten",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Fri, 11 Dec 2026 11:30:00 GMT",
-      "imagem": "https://images.nintendolife.com/7b841785ef25e/large.jpg"
-    },
-    {
-      "titulo": "Por que fãs de GTA 6 acreditam que referência oculta sugere um remaster de GTA 4 ou uma expansão de Liberty City",
-      "link": "https://br.ign.com/grand-theft-auto-iv/158452/por-que-fas-de-gta-6-acreditam-que-referencia-oculta-sugere-um-remaster-de-gta-4-ou-uma-expansao-de",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/news/w/why-gta-6-/why-gta-6-fans-think-an-easter-egg-hints-at-a-gta-4-remaster_j72c.640.jpg\" vspace=\"5\" width=\"120\" />\nSerá que a Rockstar realmente deu uma dica?",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 11 Dec 2026 11:28:35 +0000",
-      "imagem": "https://sm.ign.com/ign_br/news/w/why-gta-6-/why-gta-6-fans-think-an-easter-egg-hints-at-a-gta-4-remaster_j72c.jpg"
-    },
-    {
-      "titulo": "O maior fã! Jogador possui o mesmo jogo de Xbox 418 vezes, e ele nem é particularmente bom",
-      "link": "https://br.ign.com/kinect-adventures/158372/o-maior-fa-jogador-possui-o-mesmo-jogo-de-xbox-418-vezes-e-ele-nem-e-particularmente-bom",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/imagem_4mq3.640.jpg\" vspace=\"5\" width=\"120\" />Viciado em colecionar Kinect Adventures\nA pergunta sobre por que essa pessoa faz isso é facilmente respondida: porque é divertido e engraçado.",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 11 Dec 2026 11:00:30 +0000",
-      "imagem": "https://sm.ign.com/ign_br/screenshot/default/imagem_4mq3.jpg"
-    },
-    {
-      "titulo": "Persona 6 Shows Off Its New Protagonist In A Brief Teaser",
-      "link": "https://www.nintendolife.com/news/2026/12/persona-6-shows-off-its-new-protagonist-in-a-brief-teaser",
-      "resumo": "<p><strong>Come for the tease, stay for the music.</strong></p><p>We honestly weren't expecting <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/persona_6\">Persona 6</a> to actually show up during The Game Awards, but there it was.</p><p>It was the briefest of brief teases, mind you, wi",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Fri, 11 Dec 2026 11:00:00 GMT",
-      "imagem": "https://images.nintendolife.com/f3d74721b603a/large.jpg"
-    },
-    {
-      "titulo": "Lost Order é um novo RPG do diretor de Final Fantasy Tactics; veja o que sabemos (Exclusivo)",
-      "link": "https://br.ign.com/lost-order/158451/lost-order-e-um-novo-rpg-do-diretor-de-final-fantasy-tactics-veja-o-que-sabemos-exclusivo",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/news/l/lost-order/lost-order-is-a-new-rpg-from-final-fantasy-tactics-director_2pze.640.jpg\" vspace=\"5\" width=\"120\" />\nYasumi Matsuno, Akihiko Yoshida e a Cygames unem forças para criar um RPG free-to-play com narrativa rica",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 11 Dec 2026 10:33:27 +0000",
-      "imagem": "https://sm.ign.com/ign_br/news/l/lost-order/lost-order-is-a-new-rpg-from-final-fantasy-tactics-director_2pze.jpg"
-    },
-    {
-      "titulo": "Star Wars: Knights of the Old Republic - Remake vs. Original Comparison",
-      "link": "https://br.ign.com/star-wars-knights-of-the-old-republic-1/158457/star-wars-knights-of-the-old-republic-remake-vs-original-comparison",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/video/s/star-wars-/star-wars-knights-of-the-old-republic-remake-vs-original-com_y1u1.640.jpg\" vspace=\"5\" width=\"120\" />Re-revealed at the 2026 Game Awards, the long-awaited Star Wars: Knights of the Old Republic Remake has finally ",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 11 Dec 2026 10:27:45 +0000",
-      "imagem": "https://sm.ign.com/ign_br/video/s/star-wars-/star-wars-knights-of-the-old-republic-remake-vs-original-com_y1u1.jpg"
-    },
-    {
-      "titulo": "It Takes Two Sequel Is Bringing More Co-Op Chaos To Switch 2 In 2028",
-      "link": "https://www.nintendolife.com/news/2026/12/it-takes-two-sequel-is-bringing-more-co-op-chaos-to-switch-2-in-2028",
-      "resumo": "<p><strong>Another one?</strong></p><p>Hazelight popped up at The Game Awards to announce that it has another co-op game in the works for Switch 2, and it's an <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/it-takes-two\">It Takes Two</a> sequel!</p><p><a href=\"https://www.nintendolife",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Fri, 11 Dec 2026 10:15:00 GMT",
-      "imagem": "https://images.nintendolife.com/3adbc8a9e9426/large.jpg"
-    },
-    {
-      "titulo": "Resident Evil Requiem’s First Story DLC Revisits The Man Behind Umbrella’s Horrors",
-      "link": "https://www.gamespot.com/articles/resident-evil-requiem-first-story-dlc-revisits-the-man-behind-umbrella-horrors/",
-      "resumo": "<p class=\"wp-block-paragraph\">Capcom came out swinging at <a href=\"https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/\">The Game Awards</a>, and amid several announcements, the company also revealed a first look at <a href=\"https://www.gamespot.com/games/r",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Fri, 11 Dec 2026 10:11:51 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Echoes-of-Spencer.jpg?w=300"
-    },
-    {
-      "titulo": "Monarcas, monstros e Lady Gaga: grandes detalhes sobre The Witcher 4 diretamente da CD Projekt Red",
-      "link": "https://br.ign.com/the-witcher-4-1/158450/monarcas-monstros-e-lady-gaga-grandes-detalhes-sobre-the-witcher-4-diretamente-da-cd-projekt-red",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/feature/m/monarchs-m/monarchs-monsters-and-messed-up-milk-big-the-witcher-4-detai_s1z1.640.png\" vspace=\"5\" width=\"120\" />\nTudo o que descobrimos sobre o mais recente trailer desse RPG épico",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 11 Dec 2026 10:03:52 +0000",
-      "imagem": "https://sm.ign.com/ign_br/feature/m/monarchs-m/monarchs-monsters-and-messed-up-milk-big-the-witcher-4-detai_s1z1.png"
-    },
-    {
-      "titulo": "GTA 6 reabre debate sobre dublagem e a Rockstar diz que não é falta de vontade, mas sim as quase 500 horas de diálogo",
-      "link": "https://br.ign.com/grand-theft-auto-vi/158370/gta-6-reabre-debate-sobre-dublagem-e-a-rockstar-diz-que-nao-e-falta-de-vontade-mas-sim-as-quase-500",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/news/g/gta-6-fans/gta-6-fans-discover-eerie-cryptic-message-hidden-inside-of-a_jz6c.640.jpg\" vspace=\"5\" width=\"120\" />Segundo chefe de áudio da empresa, a ausência de dublagem se deve a \"limitações de tempo e recursos\"\nA Rockstar r",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 11 Dec 2026 10:03:21 +0000",
-      "imagem": "https://sm.ign.com/ign_br/news/g/gta-6-fans/gta-6-fans-discover-eerie-cryptic-message-hidden-inside-of-a_jz6c.jpg"
-    },
-    {
-      "titulo": "Mega Man: Dual Override Release Date Coming Next Week In New Presentation",
-      "link": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-release-date-coming-next-week-in-new-presentation",
-      "resumo": "<p><strong>Blue bombs away!</strong></p><p>Capcom has announced that it will be hosting an Anniversary Special presentation for <strong>Mega Man</strong> on <strong>16th December at 2 pm PT / 5pm ET / 10pm GMT / 11pm CET</strong>.</p><p>The presentation will celebrate the Blue Bomber's 39th annivers",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Fri, 11 Dec 2026 09:45:00 GMT",
-      "imagem": "https://images.nintendolife.com/82f20ae9c9b8f/large.jpg"
-    },
-    {
-      "titulo": "Round Up: Everything Announced At The Game Awards 2026 - All Switch 2 Reveals",
-      "link": "https://www.nintendolife.com/features/round-up-everything-announced-at-the-game-awards-2026-all-switch-2-reveals",
-      "resumo": "<p><strong>Homeric.</strong></p><p>The Game Awards 2026 has concluded, and in terms of announcements, it was a pretty darn good show!</p><p>In addition to <a href=\"https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6\">Nintendo picking up a few awards</a> (GOT",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Fri, 11 Dec 2026 09:15:00 GMT",
-      "imagem": "https://images.nintendolife.com/e387f1e507493/large.jpg"
-    },
-    {
-      "titulo": "Wow, A “Save Mass Effect” At The Game Awards",
-      "link": "https://www.gamespot.com/articles/wow-a-save-mass-effect-at-the-game-awards/",
-      "resumo": "<p class=\"wp-block-paragraph\">I didn't expect for the #SaveMassEffect petition to be acknowledged at <a href=\"https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/\">The Game Awards</a>, but then the original trilogy's director, Casey Hudson, walked out onto ",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Fri, 11 Dec 2026 05:18:58 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-194237.png?w=300"
-    },
-    {
-      "titulo": "The Game Awards 2026 highlights: 27 games coming to PlayStation",
+      "titulo": "The Game Awards 2026 highlights: 32 games coming to PlayStation",
       "link": "https://blog.playstation.com/2026/12/10/the-game-awards-2026-highlights-27-games-coming-to-playstation/",
       "resumo": "The red carpet was rolled out tonight at The Game Awards in Los Angeles to celebrate the best games from the year and the teams and talent behind them. Of course the TGAs are as much about big announcements as they are awardsCheck out some of the most exciting news, trailers, and updates for games [",
       "fonte": "PlayStation Blog",
@@ -561,42 +678,6 @@
       "imagem": ""
     },
     {
-      "titulo": "Crossfire Is More Than Just A Military Shooter, Turns Out",
-      "link": "https://www.gamespot.com/articles/crossfire-is-more-than-just-a-military-shooter-turns-out/",
-      "resumo": "<p class=\"wp-block-paragraph\">When That's No Moon's upcoming shooter Crossfire was announced earlier this year, the announcement trailer showed what looked like a straightforward narrative military shooter. A new trailer revealed at The Game Awards has flipped that on its head, introducing an eerie ",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Fri, 11 Dec 2026 04:15:15 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Crossfire-Ann_06-05-26-2659915199.jpg?w=300"
-    },
-    {
-      "titulo": "The Game Awards GOTY For 2026 Is Grand Theft Auto 6",
-      "link": "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6",
-      "resumo": "<p><strong>Nintendo picked up some awards as well.</strong></p><p>The Game Awards has wrapped up for another year, and unsurprisingly, <strong>Grand Theft Auto 6</strong> by Rockstar Games has been crowned '<strong>Game of the Year</strong>'.</p><p>Apart from GTA6, the nominees in the running for th",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Fri, 11 Dec 2026 04:15:00 GMT",
-      "imagem": "https://images.nintendolife.com/dc55af86abea6/large.jpg"
-    },
-    {
-      "titulo": "Phoenix Wright Is Back! Capcom Announces Ace Attorney: Next Chapter For Switch 2",
-      "link": "https://www.nintendolife.com/news/2026/12/phoenix-wright-is-back-capcom-announces-ace-attorney-next-chapter-for-switch-2",
-      "resumo": "<p><strong>It's \"nothing short of a miracle\".</strong></p><p>If you've missed the ace attorney <a href=\"https://www.nintendolife.com/games/switch-eshop/phoenix_wright_ace_attorney_trilogy\">Phoenix Wright</a>, the good news is he will be returning in <strong><a href=\"https://www.nintendolife.com/game",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Fri, 11 Dec 2026 04:10:00 GMT",
-      "imagem": "https://images.nintendolife.com/7e7a20a1dc2c9/large.jpg"
-    },
-    {
-      "titulo": "Star Wars: Knights Of The Old Republic Remake Is Real, And Looks Fantastic",
-      "link": "https://www.gamespot.com/articles/star-wars-knights-of-the-old-republic-remake-is-real-and-looks-fantastic/",
-      "resumo": "<p class=\"wp-block-paragraph\">After some premature leakage today, the long-in-development remake of <a href=\"https://www.gamespot.com/games/star-wars-knights-of-the-old-republic-remake/\">Star Wars: Knights of the Old Republic</a> was officially revealed. The new trailer featured in-engine footage, s",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Fri, 11 Dec 2026 04:02:08 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/original/1601/16018044/3979750-kotor.jpg?w=300"
-    },
-    {
       "titulo": "Race to the Top in Forza Horizon 6: Racers Paradise, Coming January 21",
       "link": "https://news.xbox.com/en-us/2026/12/10/forza-horizon-6-dlc-racers-paradise/",
       "resumo": "<p>Today at The Game Awards, Playground Games debuted the trailer for Forza Horizon 6: Racers Paradise, the all-new expansion coming to Forza Horizon 6 on January 21, 2027. Forza Horizon 6: Racers Paradise introduces players to the tropical island of Okinawa, a tropical racer&#8217;s paradise with a",
@@ -604,42 +685,6 @@
       "categoria": "Xbox",
       "data": "Fri, 11 Dec 2026 04:00:57 +0000",
       "imagem": ""
-    },
-    {
-      "titulo": "Injustice Returns With A Threequel In April 2027",
-      "link": "https://www.gamespot.com/articles/injustice-returns-with-a-threequel-in-april-2027/",
-      "resumo": "<p class=\"wp-block-paragraph\">While the surprise <a href=\"https://www.gamespot.com/articles/injustice-3-may-have-leaked-early-and-it-looks-very-different/\">was spoiled earlier this week</a>, the Injustice 3 reveal at <a href=\"https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-ann",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Fri, 11 Dec 2026 04:00:55 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Injustice-2.jpg?w=300"
-    },
-    {
-      "titulo": "How Clair Obscur: Expedition 33’s Soundtrack Grew From A Solo Project Into An 80,000-Seat Stadium Spectacle",
-      "link": "https://www.gamespot.com/articles/how-clair-obscur-expedition-33s-soundtrack-grew-from-a-solo-project-into-an-80000-seat-stadium-spectacle/",
-      "resumo": "<p class=\"wp-block-paragraph\">The live orchestral tour celebrating the acclaimed soundtrack of Clair Obscur: Expedition 33 is set to reach an unprecedented milestone. Sandfall Interactive and composer Lorien Testard announced during <a href=\"https://www.gamespot.com/articles/the-game-awards-2026-all",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Fri, 11 Dec 2026 04:00:00 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/original/1574/15746725/4502935-expedition33_site.jpg?w=300"
-    },
-    {
-      "titulo": "Vindictus: Defying Fate Gets First Gameplay Trailer, Open Beta Coming In January",
-      "link": "https://www.gamespot.com/articles/vindictus-defying-fate-gets-first-gameplay-trailer-open-beta-coming-in-january/",
-      "resumo": "<p class=\"wp-block-paragraph\">At <a href=\"https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/\">The Game Awards 2026</a>, Nexon revealed its first gameplay trailer for <a href=\"https://www.gamespot.com/games/vindictus-defying-fate/\">Vindictus: Defying Fate<",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Fri, 11 Dec 2026 04:00:00 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Vindictus.jpg?w=300"
-    },
-    {
-      "titulo": "Secret Level Returns With Warcraft, Little Nightmares, And … Pong?",
-      "link": "https://www.gamespot.com/articles/secret-level-returns-with-warcraft-little-nightmares-and-pong/",
-      "resumo": "<p class=\"wp-block-paragraph\"><a href=\"https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/\">The Game Awards</a> gave audiences a first look at the next season of <a href=\"https://www.gamespot.com/articles/secret-level-review-hits-and-misses/1100-6528602/\">",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Fri, 11 Dec 2026 03:57:44 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-10.50.55-PM.png?w=300"
     },
     {
       "titulo": "The Fall of Sil Myrrha Revealed: A Puzzle-Adventure Set in the Universe of Chants of Sennaar",
@@ -669,33 +714,6 @@
       "imagem": ""
     },
     {
-      "titulo": "The Dark and Vast Lands of The Witcher 4",
-      "link": "https://news.xbox.com/en-us/2026/12/10/the-dark-and-vast-lands-of-the-witcher-4/",
-      "resumo": "<p>The Game Awards 2026 provided a big showing for The Witcher 4. The World on the Brink cinematic trailer gave a fresh look at the game, focusing on a cast of new and returning characters that players will encounter as they explore the dark fantasy world. But alongside the reveals of Lady Gaga as A",
-      "fonte": "Xbox Wire",
-      "categoria": "Xbox",
-      "data": "Fri, 11 Dec 2026 02:35:00 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "The Simpsons: Hit & Run Returns Summer 2027",
-      "link": "https://news.xbox.com/en-us/2026/12/10/the-simpsons-hit-run-returns-summer-2027/",
-      "resumo": "<p>It’s finally time to drive down the streets of Springfield once more. A remaster of The Simpsons: Hit &#38; Run will arrive for XBOX Series X&#124;S, PlayStation 5, Nintendo Switch 2, and Steam in Summer 2027 – and you can wishlist the game now.  Unveiled at The Game Awards tonight by way of an o",
-      "fonte": "Xbox Wire",
-      "categoria": "Xbox",
-      "data": "Fri, 11 Dec 2026 02:33:04 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "Tomb Raider: Legacy of Atlantis – How Lara’s Upcoming Adventure Will Connect Her Past to Her Future",
-      "link": "https://news.xbox.com/en-us/2026/12/10/tomb-raider-legacy-of-atlantis-narrative-layer/",
-      "resumo": "<p>Through every preview this year, from the hands-on tombs of Peru to the reveal of Greece, one part of Tomb Raider: Legacy of Atlantis stayed under wraps: a brand-new narrative layer. This present-day storyline connects Lara&#8217;s earliest adventure to her future – and points the way toward her ",
-      "fonte": "Xbox Wire",
-      "categoria": "Xbox",
-      "data": "Fri, 11 Dec 2026 02:32:39 +0000",
-      "imagem": ""
-    },
-    {
       "titulo": "God of War Laufey’s new Story Trailer showcases Faye’s deadly magic",
       "link": "https://blog.playstation.com/2026/12/10/god-of-war-laufeys-new-story-trailer-showcases-fayes-deadly-magic/",
       "resumo": "God of War Laufey’s story trailer debuted at The Game Awards, revealing brand new details about Faye’s adventure through the afterlife of the gods coming to you on May 20, 2027. After awakening unexpectedly in a strange land after her funeral, Laufey (Faye) discovers the plans she made to protect Kr",
@@ -703,24 +721,6 @@
       "categoria": "PlayStation",
       "data": "Fri, 11 Dec 2026 02:22:13 +0000",
       "imagem": "https://blog.playstation.com/uploads/2026/12/81d3de5d20953bf2a8788543739e72ed634280f5.mp4"
-    },
-    {
-      "titulo": "BioShock Memento Mori and BioShock (2028) Revealed",
-      "link": "https://news.xbox.com/en-us/2026/12/10/bioshock-memento-mori-and-bioshock-2028-revealed/",
-      "resumo": "<p>Step into the lighthouse and bear witness to the future of the BioShock series. As revealed during The Game Awards on December 10, BioShock Memento Mori brings the franchise into its next era, and you can watch its first teaser below. You&#8217;ll also find a trailer for the newly unveiled BioSho",
-      "fonte": "Xbox Wire",
-      "categoria": "Xbox",
-      "data": "Fri, 11 Dec 2026 01:48:01 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "The Game Awards 2026: All The Biggest Announcements And Games",
-      "link": "https://www.gamespot.com/articles/the-game-awards-2026-all-the-biggest-announcements-and-games/",
-      "resumo": "<p class=\"wp-block-paragraph\">As the holiday season approaches, so too does The Game Awards, the annual video game awards ceremony and trailer extravaganza hosted by Geoff Keighley. </p>\n\n\n\n<p class=\"wp-block-paragraph\">This year's event saw multiple games teased in the days leading up to the event,",
-      "fonte": "GameSpot",
-      "categoria": "Geral",
-      "data": "Fri, 11 Dec 2026 00:00:00 +0000",
-      "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/gagawitcher.jpg?w=300"
     }
   ]
 }
