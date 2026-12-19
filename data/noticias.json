@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "18/12/2026 às 21:28",
+  "atualizado_em": "19/12/2026 às 03:24",
   "total": 80,
   "noticias": [
     {
@@ -50,7 +50,7 @@
     {
       "titulo": "Flag Editor Now Available in Studio",
       "link": "https://devforum.roblox.com/t/flag-editor-now-available-in-studio/5035650",
-      "resumo": "<aside class=\"quote no-group\">\n<blockquote>\n<h3>Key Takeaways</h3>\n<p>You can now use Roblox’s newly redesigned, formerly internal Flag Editor plugin directly inside Studio. Easily toggle and inspect Fast Flags to troubleshoot bugs and test engine behavior without manually editing configuration file",
+      "resumo": "<aside class=\"quote no-group\">\n<blockquote>\n<h3>Key Takeaways</h3>\n<p>You can now use Roblox’s newly redesigned, formerly internal Flag Editor plugin directly inside Studio. Easily toggle and inspect Fast Flags without manually editing configuration files.</p>\n<p>In Studio, go to <strong>File &gt; S",
       "fonte": "Roblox - Anúncios",
       "categoria": "Roblox",
       "data": "Wed, 16 Dec 2026 22:48:11 +0000",
@@ -81,24 +81,6 @@
       "fonte": "Roblox - Anúncios",
       "categoria": "Roblox",
       "data": "Wed, 16 Dec 2026 21:01:31 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "[Early Access] Improved Navigation: Better Pathfinding for NPCs of Every Size",
-      "link": "https://devforum.roblox.com/t/early-access-improved-navigation-better-pathfinding-for-npcs-of-every-size/5035446",
-      "resumo": "<aside class=\"quote no-group\">\n<blockquote>\n<h3>Key Takeaways</h3>\n<p>Improved Navigation is now available through Early Access. <a href=\"https://survey.roblox.com/jfe/form/SV_ekTgkLUlxvjZ7me\">Apply here</a>. It fixes long-standing pathfinding quality and performance issues and adds tools to test pa",
-      "fonte": "Roblox - Anúncios",
-      "categoria": "Roblox",
-      "data": "Wed, 16 Dec 2026 20:15:48 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "[Full Release] Luau Asset Creation APIs for Plugins, MCP, Open-Cloud",
-      "link": "https://devforum.roblox.com/t/full-release-luau-asset-creation-apis-for-plugins-mcp-open-cloud/5035325",
-      "resumo": "<aside class=\"quote no-group\">\n<blockquote>\n<h3>Key Takeaways</h3>\n<p>You can now use the asset creation APIs <code>CreateAssetAsync</code> and <code>CreateAssetVersionAsync</code> in plugins, Assistant, MCP, and Open Cloud Luau Execution. The new, simpler <a href=\"https://create.roblox.com/docs/ref",
-      "fonte": "Roblox - Anúncios",
-      "categoria": "Roblox",
-      "data": "Wed, 16 Dec 2026 18:35:53 +0000",
       "imagem": ""
     },
     {
@@ -273,24 +255,6 @@
       "imagem": ""
     },
     {
-      "titulo": "Free Play Days – Call of Duty: Modern Warfare 4, NBA 2K27, Palworld, Mega Man Legacy Collection 2, and More",
-      "link": "https://news.xbox.com/en-us/2026/12/17/free-play-days-12-16-2026/",
-      "resumo": "<p>Gear up for a massive weekend with Free Play Days! NBA 2K27 Standard Edition, Palworld, ARK: Survival Ascended, SLEEP AWAKE, Wildgate, Stellaris: Console Edition, and Thomas &#38; Friends: Wonders of Sodor are available from Thursday, December 17 through Sunday, December 20. Bloodstained: Ritual ",
-      "fonte": "Xbox Wire",
-      "categoria": "Xbox",
-      "data": "Thu, 17 Dec 2026 16:00:00 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "How to Buy a Digital Game as a Gift This Holiday",
-      "link": "https://news.xbox.com/en-us/2026/12/17/xbox-digital-game-gift-gifting-holiday-2026/",
-      "resumo": "<p>If you want to give a game to a friend or family member this holiday season, gifting a digital game is a great and convenient option. With the Windows and XBOX stores available across consoles, PCs, handhelds, and the web, it&#8217;s easy to send a digital gift in just a few clicks. You can watch",
-      "fonte": "Xbox Wire",
-      "categoria": "Xbox",
-      "data": "Thu, 17 Dec 2026 15:00:00 +0000",
-      "imagem": ""
-    },
-    {
       "titulo": "An inside look at how PS5 is tested for quality and reliability",
       "link": "https://blog.playstation.com/2026/12/17/an-inside-look-at-how-ps5-is-tested-for-quality-and-reliability/",
       "resumo": "When you’re immersed in a game, you probably don’t think much about the hardware’s build. You hit the power button, it boots up, and the controller responds instantly to every input. Whether it’s a sweltering summer day or a freezing winter night, during hours of back-to-back gaming sessions, your e",
@@ -363,6 +327,24 @@
       "imagem": ""
     },
     {
+      "titulo": "Expanding the Worlds of Halo and Warcraft with Skydance",
+      "link": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/",
+      "resumo": "<p>Today, we&#8217;re excited to share that we&#8217;re expanding our partnership with Skydance to bring two of our most iconic worlds to new screens. Halo will be developed into the first-ever Halo feature film and Warcraft into a television series. The Warcraft series will be executive produced by",
+      "fonte": "Xbox Wire",
+      "categoria": "Xbox",
+      "data": "Sat, 19 Dec 2026 01:42:00 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Final Fantasy 40th Anniversary Uniqlo Range Officially Announced",
+      "link": "https://www.nintendolife.com/news/2026/12/final-fantasy-40th-anniversary-uniqlo-range-officially-announced",
+      "resumo": "<p><strong>Celebrating 40 years of adventure.</strong></p><p></p><p>The legendary JRPG series <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/final-fantasy-vii-revelation\">Final Fantasy</a> is celebrating its 40th anniversary this week, and to celebrate this, Japanese clothing maker Un",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Sat, 19 Dec 2026 01:05:00 GMT",
+      "imagem": "https://images.nintendolife.com/553aa57813f09/large.jpg"
+    },
+    {
       "titulo": "Team Fortress 2 Update Released",
       "link": "https://store.steampowered.com/news/293917/",
       "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security and stability improvements<br /></ul>",
@@ -370,6 +352,42 @@
       "categoria": "Steam",
       "data": "Mon, 23 Nov 2026 14:35:00 -0800",
       "imagem": ""
+    },
+    {
+      "titulo": "Dumpster Gang on PC: “Trash Talking” With Creators of the Viral Raccoon Game",
+      "link": "https://news.xbox.com/en-us/2026/12/18/dumpster-gang-on-pc/",
+      "resumo": "<p>Video games have allowed us to fulfil all kinds of exciting fantasies over the years. To explore strange new worlds. To venture deep into outer space. To foster a loving relationship with our bank robber girlfriend while fixing the roof of a leaky shack in the Florida Keys. (Truly, the greatest m",
+      "fonte": "Xbox Wire",
+      "categoria": "Xbox",
+      "data": "Fri, 18 Dec 2026 23:00:00 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Weekly Recap: December 14 – 18, 2026",
+      "link": "https://devforum.roblox.com/t/weekly-recap-december-14-%E2%80%93-18-2026/5038569",
+      "resumo": "<blockquote>\n<h3><strong>Key Takeaways</strong></h3>\n<p>Headless Studio entered Early Access so AI agents can work without a Studio window, and Open Cloud added 350+ new endpoints for automating game workflows. Ads Manager also added a new beta goal, Only longer plays, to help you playtest new games",
+      "fonte": "Roblox - Anúncios",
+      "categoria": "Roblox",
+      "data": "Fri, 18 Dec 2026 22:48:23 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "[Early Access Program] Headless Roblox Studio MCP",
+      "link": "https://devforum.roblox.com/t/early-access-program-headless-roblox-studio-mcp/5038555",
+      "resumo": "<blockquote>\n<h3>Key Takeaways</h3>\n<p>You can now run Studio without launching the UI for use by external agents over MCP.</p>\n<p>Headless Studio uses less memory and CPU and never shows a window, so you can run more agents in parallel and keep working without interruption.</p>\n<p>This is a very ea",
+      "fonte": "Roblox - Anúncios",
+      "categoria": "Roblox",
+      "data": "Fri, 18 Dec 2026 22:34:16 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Alugar um PS5 ou um iPhone faz sentido? Veja o que está incluído em cada plano",
+      "link": "https://br.ign.com/tech/158688/alugar-um-ps5-ou-um-iphone-faz-sentido-veja-o-que-esta-incluido-em-cada-plano",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/capa-ps5-iphone-por-assinatura-ign_6qvj.640.jpg\" vspace=\"5\" width=\"120\" />\nNa allu, o PS5 Slim Digital tem planos a partir de três meses, e o iPhone 17 pode ser assinado por um ano",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Fri, 18 Dec 2026 22:13:48 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/capa-ps5-iphone-por-assinatura-ign_6qvj.jpg"
     },
     {
       "titulo": "Duas coisas que mais quero nos games em 2027 estavam sumidas por um tempo e retornam com força total",
@@ -633,15 +651,6 @@
       "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Zelda-Direct.jpg?w=300"
     },
     {
-      "titulo": "Fenômeno que dominou as trilhas de animes e games: biografia do Stray Kids está no app do Skeelo; saiba como ler",
-      "link": "https://br.ign.com/descontos/158646/fenomeno-que-dominou-as-trilhas-de-animes-e-games-biografia-do-stray-kids-esta-no-app-do-skeelo-saib",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/fotojet-2026-12-17t201220298_upuq.640.jpg\" vspace=\"5\" width=\"120\" />\nDescubra como o grupo de K-pop construiu sua trajetória e conquistou o público internacional em biografia disponível no app do Skeelo",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 18 Dec 2026 14:03:21 +0000",
-      "imagem": "https://sm.ign.com/ign_br/screenshot/default/fotojet-2026-12-17t201220298_upuq.jpg"
-    },
-    {
       "titulo": "Final Fantasy X: 25th Anniversary Interview",
       "link": "https://blog.playstation.com/2026/12/18/final-fantasy-x-25th-anniversary-interview/",
       "resumo": "Twenty-five years after its release on the PlayStation 2, Final Fantasy X remains a standout entry in the storied RPG series. After three titles on the PlayStation that had helped redefine storytelling and visuals in games across the industry, FFX was another major generational shift. It was the fir",
@@ -703,15 +712,6 @@
       "categoria": "Nintendo",
       "data": "Fri, 18 Dec 2026 06:00:00 GMT",
       "imagem": "https://images.nintendolife.com/e543e375c12ca/large.jpg"
-    },
-    {
-      "titulo": "Nintendo Music Update Adds Two Mario Picross Albums, Here's Every Song Included",
-      "link": "https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included",
-      "resumo": "<p><strong>\"Chisel away at these songs\".</strong></p><p><a href=\"https://www.nintendolife.com/games/mobile/nintendo_music\">Nintendo Music</a> has added a lot of albums in 2026, but it's not done just yet. Today the app has been updated with the soundtracks from <a href=\"https://www.nintendolife.com/",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Fri, 18 Dec 2026 04:25:00 GMT",
-      "imagem": "https://images.nintendolife.com/5bad6c75786f6/large.jpg"
     },
     {
       "titulo": "Team Fortress 2 Update Released",
