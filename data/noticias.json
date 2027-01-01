@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "01/01/2027 às 14:18",
+  "atualizado_em": "01/01/2027 às 23:04",
   "total": 80,
   "noticias": [
     {
@@ -262,15 +262,6 @@
       "categoria": "Roblox",
       "data": "Tue, 01 Dec 2026 18:59:07 +0000",
       "imagem": ""
-    },
-    {
-      "titulo": "Quer trocar de monitor? Samsung Odyssey G5 curvo de 32 polegadas está em promoção no Mercado Livre",
-      "link": "https://br.ign.com/descontos/158933/quer-trocar-de-monitor-samsung-odyssey-g5-curvo-de-32-polegadas-esta-em-promocao-no-mercado-livre",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/odyssey-g5-32-capa-1280x720_d9wx.640.jpg\" vspace=\"5\" width=\"120\" />\nMonitor gamer curvo tem resolução QHD, 165 Hz e 1 ms de resposta",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Thu, 31 Dec 2026 18:31:51 +0000",
-      "imagem": "https://sm.ign.com/ign_br/screenshot/default/odyssey-g5-32-capa-1280x720_d9wx.jpg"
     },
     {
       "titulo": "The Music Of Mother Will Celebrate Mother 3's 20th Anniversary With Concert Livestream",
@@ -588,15 +579,6 @@
       "imagem": ""
     },
     {
-      "titulo": "Fate/Extra Record demo launches on PS5 today",
-      "link": "https://blog.playstation.com/2026/12/18/fate-extra-record-demo-launches-on-ps5-today/",
-      "resumo": "Today your quest to emerge victorious in the Moon Holy Grail War begins. Available now at PlayStation Store, the Fate/Extra Record demo is an expansive introduction to the full game, allowing you to play through the full first week of the game&#8217;s story with either protagonist and with any of th",
-      "fonte": "PlayStation Blog",
-      "categoria": "PlayStation",
-      "data": "Fri, 18 Dec 2026 15:01:06 +0000",
-      "imagem": ""
-    },
-    {
       "titulo": "Team Fortress 2 Update Released",
       "link": "https://store.steampowered.com/news/298873/",
       "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security and stability improvements<br /><li>Updated the Celestial Aegis, Celestia",
@@ -604,6 +586,51 @@
       "categoria": "Steam",
       "data": "Fri, 11 Dec 2026 15:29:00 -0800",
       "imagem": ""
+    },
+    {
+      "titulo": "Zelda Ocarina of Time: por 28 anos, todos entraram no castelo da mesma maneira, mas existe outro caminho",
+      "link": "https://br.ign.com/the-legend-of-zelda-ocarina-of-time-2026/158869/zelda-ocarina-of-time-por-28-anos-todos-entraram-no-castelo-da-mesma-maneira-mas-existe-outro-caminh",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/blob_hu7s.640.png\" vspace=\"5\" width=\"120\" />\nOcarina of Time continua a fascinar jogadores, mesmo 28 anos após seu lançamento",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Fri, 01 Jan 2027 18:03:21 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/blob_hu7s.png"
+    },
+    {
+      "titulo": "Série policial de sucesso da Netflix, com mais de 38 milhões de visualizações, retorna com uma sequência",
+      "link": "https://br.ign.com/netflix/158865/serie-policial-de-sucesso-da-netflix-com-mais-de-38-milhoes-de-visualizacoes-retorna-com-uma-sequenc",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/blob_feut.640.png\" vspace=\"5\" width=\"120\" />\nMais um crime e turbulência emocional aguardam os detetives nos novos episódios, ambientados durante as festas de fim de ano",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Fri, 01 Jan 2027 17:03:21 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/blob_feut.png"
+    },
+    {
+      "titulo": "“Rígido como uma estaca, míope como uma toupeira e feio como o pecado”: Jean-Claude Van Damme nem sempre foi o herói de filmes de ação que todos conhecemos",
+      "link": "https://br.ign.com/jean-claude-van-damme/158864/rigido-como-uma-estaca-miope-como-uma-toupeira-e-feio-como-o-pecado-jean-claude-van-damme-nem-sempre",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/blob_yk6d.640.png\" vspace=\"5\" width=\"120\" />\nO cinema de ação dos anos 90 teria sido muito diferente sem Jean-Claude Van Damme",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Fri, 01 Jan 2027 16:03:21 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/blob_yk6d.png"
+    },
+    {
+      "titulo": "14 most-wanted PS5 games of early 2027",
+      "link": "https://blog.playstation.com/2027/01/01/14-most-wanted-ps5-games-of-early-2027/",
+      "resumo": "We were absolutely buried in great games in 2026. The vast and strange open world of Control Resonant, the frightening story driven horrors of Silent Hill: Townfall, the beautiful skies of Ace Combat 8: Wings of Theve, the ludicrously speedy races of Star Wars: Galactic Racer, and the shockingly det",
+      "fonte": "PlayStation Blog",
+      "categoria": "PlayStation",
+      "data": "Fri, 01 Jan 2027 16:00:00 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Spyro nem sempre foi roxo: Insomniac testou mais de uma dúzia de cores antes de encontrar a definitiva",
+      "link": "https://br.ign.com/spyro-a-realm-beyond/158863/spyro-nem-sempre-foi-roxo-insomniac-testou-mais-de-uma-duzia-de-cores-antes-de-encontrar-a-definitiv",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/blob_jt13.640.png\" vspace=\"5\" width=\"120\" />\nExistem personagens de videogames que ficam gravados em nossa memória por causa de sua imagem icônica",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Fri, 01 Jan 2027 15:03:21 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/blob_jt13.png"
     },
     {
       "titulo": "Antes de criar um dos cozy games mais originais, este diretor costumava se perder na mansão de Lara Croft",
@@ -676,33 +703,6 @@
       "categoria": "Nintendo",
       "data": "Fri, 01 Jan 2027 12:00:00 GMT",
       "imagem": "https://images.nintendolife.com/bac5d92b55deb/large.jpg"
-    },
-    {
-      "titulo": "A explicação para a magia superpoderosa do Doutor Destino em Vingadores esteve escondida sob sua máscara o tempo todo",
-      "link": "https://br.ign.com/avengers-doomsday/158838/a-explicacao-para-a-magia-superpoderosa-do-doutor-destino-em-vingadores-esteve-escondida-sob-sua-mas",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/news/t/the-explan/the-explanation-for-doctor-dooms-overpowered-magic-in-avenge_zmnz.640.jpg\" vspace=\"5\" width=\"120\" />E só aparece por um nanossegundo no filme\n<p>Criar a próxima ameaça do nível dos Vingadores depois de Thanos não ",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 01 Jan 2027 11:00:27 +0000",
-      "imagem": "https://sm.ign.com/ign_br/news/t/the-explan/the-explanation-for-doctor-dooms-overpowered-magic-in-avenge_zmnz.jpg"
-    },
-    {
-      "titulo": "Será que Final Fantasy 7: Revelation fará jus à excelente história original?",
-      "link": "https://br.ign.com/final-fantasy-vii-revelation/158835/sera-que-final-fantasy-7-revelation-fara-jus-a-excelente-historia-original",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/feature/c/can-final-/can-final-fantasy-7-revelation-do-the-great-original-story-j_t159.640.jpg\" vspace=\"5\" width=\"120\" />Sabemos como isso termina… ou será que sabemos?\n<p>“Sete segundos até o fim”, diz Sephiroth a Cloud no final d",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 01 Jan 2027 10:03:19 +0000",
-      "imagem": "https://sm.ign.com/ign_br/feature/c/can-final-/can-final-fantasy-7-revelation-do-the-great-original-story-j_t159.jpg"
-    },
-    {
-      "titulo": "Pokémon: Ventos e Ondas pode revitalizar completamente a franquia em 2027",
-      "link": "https://br.ign.com/pokemon-winds-waves/158831/pokemon-ventos-e-ondas-pode-revitalizar-completamente-a-franquia-em-2027",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/feature/p/pokemon-wi/pokemon-winds-and-waves-could-completely-revitalize-the-fran_xmpy.640.jpg\" vspace=\"5\" width=\"120\" />A 10ª geração precisa ser algo realmente especial\n<p>Ainda há muitas coisas que não sabemos sobre Pokémon Vent",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 01 Jan 2027 09:03:20 +0000",
-      "imagem": "https://sm.ign.com/ign_br/feature/p/pokemon-wi/pokemon-winds-and-waves-could-completely-revitalize-the-fran_xmpy.jpg"
     },
     {
       "titulo": "Editorial: Happy 2027 From Team Nintendo Life",
