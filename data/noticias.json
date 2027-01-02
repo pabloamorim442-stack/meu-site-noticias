@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "02/01/2027 às 04:21",
+  "atualizado_em": "02/01/2027 às 12:52",
   "total": 80,
   "noticias": [
     {
@@ -31,11 +31,29 @@
     },
     {
       "titulo": "Team Fortress 2 Update Released",
+      "link": "https://store.steampowered.com/news/295560/",
+      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Fixed clients not respawning when killed<br /></ul>",
+      "fonte": "Steam News",
+      "categoria": "Steam",
+      "data": "Wed, 25 Nov 2026 18:57:00 -0800",
+      "imagem": ""
+    },
+    {
+      "titulo": "Team Fortress 2 Update Released",
+      "link": "https://store.steampowered.com/news/295555/",
+      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>For mod developers: Updated Rubikon<br /></ul>",
+      "fonte": "Steam News",
+      "categoria": "Steam",
+      "data": "Wed, 25 Nov 2026 17:09:00 -0800",
+      "imagem": ""
+    },
+    {
+      "titulo": "Team Fortress 2 Update Released",
       "link": "https://store.steampowered.com/news/300785/",
       "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Fixed some map scripts not being able to read certain player information<br /><li>",
       "fonte": "Steam News",
       "categoria": "Steam",
-      "data": "Wed, 23 Dec 2026 21:22:00 +0100",
+      "data": "Wed, 23 Dec 2026 12:22:00 -0800",
       "imagem": ""
     },
     {
@@ -102,15 +120,6 @@
       "imagem": ""
     },
     {
-      "titulo": "Team Fortress 2 Update Released",
-      "link": "https://store.steampowered.com/news/299505/",
-      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security and stability improvements<br /><li>Fixed Explosive Headshot working on i",
-      "fonte": "Steam News",
-      "categoria": "Steam",
-      "data": "Wed, 16 Dec 2026 02:39:00 +0100",
-      "imagem": ""
-    },
-    {
       "titulo": "Release Notes for 750",
       "link": "https://devforum.roblox.com/t/release-notes-for-750/5025242",
       "resumo": "<p>Hey everyone, 750 is out the door. As far as I know, this is the second-to-last release of the year, but don’t quote me on that. Any holiday traditions you’re particularly looking forward to? I’m excited to eat anywhere from 6–26 cookies, dunk some fresh bread into a bisque, and maybe even put a ",
@@ -125,25 +134,7 @@
       "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Fixed PDA and Sapper Festivizer models not drawing in the loadout screen (communit",
       "fonte": "Steam News",
       "categoria": "Steam",
-      "data": "Wed, 09 Dec 2026 23:17:00 +0100",
-      "imagem": ""
-    },
-    {
-      "titulo": "Team Fortress 2 Update Released",
-      "link": "https://store.steampowered.com/news/298076/",
-      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security fixes for Mann vs. Machine<br /></ul>",
-      "fonte": "Steam News",
-      "categoria": "Steam",
-      "data": "Wed, 09 Dec 2026 01:34:00 +0100",
-      "imagem": ""
-    },
-    {
-      "titulo": "Team Fortress 2 Update Released",
-      "link": "https://store.steampowered.com/news/297840/",
-      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><br /><br /><b>Happy Smissmas 2026!</b><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>All players who play TF2 during the e",
-      "fonte": "Steam News",
-      "categoria": "Steam",
-      "data": "Wed, 09 Dec 2026 00:35:00 +0100",
+      "data": "Wed, 09 Dec 2026 14:17:00 -0800",
       "imagem": ""
     },
     {
@@ -228,12 +219,39 @@
       "imagem": ""
     },
     {
+      "titulo": "Team Fortress 2 Update Released",
+      "link": "https://store.steampowered.com/news/299505/",
+      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security and stability improvements<br /><li>Fixed Explosive Headshot working on i",
+      "fonte": "Steam News",
+      "categoria": "Steam",
+      "data": "Tue, 15 Dec 2026 17:39:00 -0800",
+      "imagem": ""
+    },
+    {
       "titulo": "Release Notes for 747",
       "link": "https://devforum.roblox.com/t/release-notes-for-747/4985911",
       "resumo": "<p>Hey creators! Studio 747 has landed… no pun intended related to the long-running 747 aircraft.</p>\n<p>Here’s the details…</p>\n<aside class=\"onebox allowlistedgeneric\">\n  <header class=\"source\">\n      <img alt=\"\" class=\"site-icon\" height=\"48\" src=\"https://devforum-uploads.s3.dualstack.us-east-2.am",
       "fonte": "Roblox - Atualizações",
       "categoria": "Roblox",
       "data": "Tue, 10 Nov 2026 18:52:46 +0000",
+      "imagem": ""
+    },
+    {
+      "titulo": "Team Fortress 2 Update Released",
+      "link": "https://store.steampowered.com/news/298076/",
+      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security fixes for Mann vs. Machine<br /></ul>",
+      "fonte": "Steam News",
+      "categoria": "Steam",
+      "data": "Tue, 08 Dec 2026 16:34:00 -0800",
+      "imagem": ""
+    },
+    {
+      "titulo": "Team Fortress 2 Update Released",
+      "link": "https://store.steampowered.com/news/297840/",
+      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><br /><br /><b>Happy Smissmas 2026!</b><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>All players who play TF2 during the e",
+      "fonte": "Steam News",
+      "categoria": "Steam",
+      "data": "Tue, 08 Dec 2026 15:35:00 -0800",
       "imagem": ""
     },
     {
@@ -253,51 +271,6 @@
       "categoria": "Nintendo",
       "data": "Thu, 31 Dec 2026 18:30:00 GMT",
       "imagem": "https://images.nintendolife.com/d9cd1b2c8e2c6/large.jpg"
-    },
-    {
-      "titulo": "Here Are All The Games Coming To The eShop This Week (31st December)",
-      "link": "https://www.nintendolife.com/news/2026/12/here-are-all-the-games-coming-to-the-eshop-this-week-31st-december",
-      "resumo": "<p><strong>Big Hops Together! Ridge Racer 2! RollerCoaster Tycoon 3!</strong></p><p>It's time for North America's Nintendo Download update and our Switch eShop round-up for <strong>December 31st 2026</strong>.</p><p>Yes, we've arrived, it's the final day of the year, and since it's the Holiday seaso",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Thu, 31 Dec 2026 16:00:00 GMT",
-      "imagem": "https://images.nintendolife.com/b4ef7d0e438b3/large.jpg"
-    },
-    {
-      "titulo": "Silent Hill Creator's Body-Swapping Horror Has Been Rated For Switch 2",
-      "link": "https://www.nintendolife.com/news/2026/12/silent-hill-creators-body-swapping-horror-has-been-rated-for-switch-2",
-      "resumo": "<p><strong>Dead Island 2 also rated.</strong></p><p>If you thought ports would be calming down on Switch 2, think again. Two ratings for a couple of games have appeared on the Taiwanese ratings board for Switch 2, via the <a class=\"external\" href=\"https://www.reddit.com/r/GamingLeaksAndRumours/\">Gam",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Thu, 31 Dec 2026 15:00:00 GMT",
-      "imagem": "https://images.nintendolife.com/00ac81a6eeb3a/large.jpg"
-    },
-    {
-      "titulo": "Queen's Domain Sequel Is Unlikely, But Next Game Will Take Place In \"Connected Universe\"",
-      "link": "https://www.nintendolife.com/news/2026/12/queens-domain-sequel-is-unlikely-but-next-game-will-take-place-in-connected-universe",
-      "resumo": "<p><strong>\"We were gonna probably not approach sequels ever\".</strong></p><p>It's safe to say that <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/queens-domain\">Queen's Domain</a> has been a hit, selling 500,000 copies in just a few months and appearing in various Game of the Year li",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Thu, 31 Dec 2026 13:30:00 GMT",
-      "imagem": "https://images.nintendolife.com/07b6df2b1766d/large.jpg"
-    },
-    {
-      "titulo": "Team Fortress 2 Update Released",
-      "link": "https://store.steampowered.com/news/295560/",
-      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Fixed clients not respawning when killed<br /></ul>",
-      "fonte": "Steam News",
-      "categoria": "Steam",
-      "data": "Thu, 26 Nov 2026 03:57:00 +0100",
-      "imagem": ""
-    },
-    {
-      "titulo": "Team Fortress 2 Update Released",
-      "link": "https://store.steampowered.com/news/295555/",
-      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>For mod developers: Updated Rubikon<br /></ul>",
-      "fonte": "Steam News",
-      "categoria": "Steam",
-      "data": "Thu, 26 Nov 2026 02:09:00 +0100",
-      "imagem": ""
     },
     {
       "titulo": "Mysterious Mages Join Starward and Nanoha EXGV Collaboration Begins Today",
@@ -359,7 +332,7 @@
       "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Fixed the Adjust Unusual slider also affecting the smoke effect for cosmetics<br /",
       "fonte": "Steam News",
       "categoria": "Steam",
-      "data": "Thu, 10 Dec 2026 23:49:00 +0100",
+      "data": "Thu, 10 Dec 2026 14:49:00 -0800",
       "imagem": ""
     },
     {
@@ -381,13 +354,67 @@
       "imagem": ""
     },
     {
-      "titulo": "Team Fortress 2 Update Released",
-      "link": "https://store.steampowered.com/news/298873/",
-      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security and stability improvements<br /><li>Updated the Celestial Aegis, Celestia",
-      "fonte": "Steam News",
-      "categoria": "Steam",
-      "data": "Sat, 12 Dec 2026 00:29:00 +0100",
-      "imagem": ""
+      "titulo": "Esperava há 15 anos que esperava por um jogo assim: veteranos de The Witcher 2 combinam estilo de Arcane com fantasia gótica sombria",
+      "link": "https://br.ign.com/koshmar-the-last-reverie/158913/esperava-ha-15-anos-que-esperava-por-um-jogo-assim-veteranos-de-the-witcher-2-combinam-estilo-de-arc",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/photo/default/blob_v4y1.640.jpg\" vspace=\"5\" width=\"120\" />Koshmar: The Last Reverie se inspira na série de American McGee e em Arcane, mas acrescenta opções de escolha, combate do tipo hack and slash e mundos oníricos\n<p>Há uma dec",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Sat, 02 Jan 2027 12:02:31 +0000",
+      "imagem": "https://sm.ign.com/ign_br/photo/default/blob_v4y1.jpg"
+    },
+    {
+      "titulo": "Opinion: It Took Me Nearly 20 Years To Fall Into Mario Galaxy's Orbit",
+      "link": "https://www.nintendolife.com/features/opinion-it-took-me-nearly-20-years-to-fall-into-mario-galaxys-orbit",
+      "resumo": "<p><strong>Just one click away.</strong></p><p><em>Over the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from</em> <em><a class=\"external\" href=\"https://www.nintendolife.com/tags/best-of-2026\" rel=\"noopener\">2026</a></em><em>. This article ",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Sat, 02 Jan 2027 12:00:00 GMT",
+      "imagem": "https://images.nintendolife.com/e188c7570efc8/large.jpg"
+    },
+    {
+      "titulo": "Ex-desenvolvedor do GTA 5 acredita que Rockstar já vem trabalhando EM Red Dead Redemption 3 há algum tempo, mas alerta para uma grande mudança",
+      "link": "https://br.ign.com/red-dead-redemption-2/158910/ex-desenvolvedor-do-gta-5-acredita-que-rockstar-ja-vem-trabalhando-em-red-dead-redemption-3-ha-algum",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/1200-800-1_dyqx.640.jpg\" vspace=\"5\" width=\"120\" />Joe Rubino acredita que a IA permitirá que os tempos de desenvolvimento de videogames como GTA 6 sejam reduzidos pela metade\n<p>Já se passaram oito anos desde que",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Sat, 02 Jan 2027 11:02:32 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/1200-800-1_dyqx.jpg"
+    },
+    {
+      "titulo": "GTA 6 pode trazer de volta um dos grandes atrativos do GTA 5: proprietários da Rockstar registraram uma marca que aponta nessa direção",
+      "link": "https://br.ign.com/grand-theft-auto-vi/158909/gta-6-pode-trazer-de-volta-um-dos-grandes-atrativos-do-gta-5-proprietarios-da-rockstar-registraram-u",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/1200-800_1ayg.640.jpg\" vspace=\"5\" width=\"120\" />A Take-Two solicitou o registro da SixM, cuja documentação menciona o que se pode esperar do roleplay de GTA 6\n<p>Desde que GTA 6 chegou ao mercado no último dia 19",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Sat, 02 Jan 2027 10:02:27 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/1200-800_1ayg.jpg"
+    },
+    {
+      "titulo": "Talking Point: What Are You Playing This Weekend? (2nd January)",
+      "link": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-2nd-january",
+      "resumo": "<p><strong>Resolutions.</strong></p><p>How are we all doing? However you saw in the New Year, we hope you've kicked off 2027 in style and comfort.</p><p>It's been calm as expected in the world of gaming news, although there have been some betwixtmas tidbits: <a href=\"https://www.nintendolife.com/gam",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Sat, 02 Jan 2027 10:00:00 GMT",
+      "imagem": "https://images.nintendolife.com/c36e693d4dd32/large.jpg"
+    },
+    {
+      "titulo": "Um homem de 71 anos joga Zelda: Breath of the Wild pela primeira vez e escreve uma mensagem carinhosa para o filho após uma das melhores missões",
+      "link": "https://br.ign.com/the-legend-of-zelda-breath-of-the-wild-1/158907/um-homem-de-71-anos-joga-zelda-breath-of-the-wild-pela-primeira-vez-e-escreve-uma-mensagem-carinhosa",
+      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/zelda-botw-link-6413196_dub8.640.jpg\" vspace=\"5\" width=\"120\" />Nunca é tarde\n<p>The Legend of Zelda: Breath of the Wild é uma obra-prima absoluta e continua sendo um excelente exemplo de design excepcional de mun",
+      "fonte": "IGN Brasil",
+      "categoria": "Geral",
+      "data": "Sat, 02 Jan 2027 09:02:28 +0000",
+      "imagem": "https://sm.ign.com/ign_br/screenshot/default/zelda-botw-link-6413196_dub8.jpg"
+    },
+    {
+      "titulo": "Rumour: LEGO Star Wars: The Skywalker Saga Switch 2 Physical Release Spotted",
+      "link": "https://www.nintendolife.com/news/2027/01/rumour-lego-star-wars-the-skywalker-saga-switch-2-physical-release-spotted",
+      "resumo": "<p><strong>Hello there!</strong></p><p>At a convention in Zurich in 2025, <a href=\"https://www.nintendolife.com/games/nintendo-switch/lego_star_wars_the_skywalker_saga\">LEGO Star Wars: The Skywalker Saga</a> was <a href=\"https://www.nintendolife.com/news/2025/09/rumour-a-bunch-of-lego-games-might-ge",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Sat, 02 Jan 2027 07:00:00 GMT",
+      "imagem": "https://images.nintendolife.com/d58ca5a51f089/large.jpg"
     },
     {
       "titulo": "Video: Melty Blood: Twi-Lumina Official Opening Animation Unveiled",
@@ -440,7 +467,7 @@
       "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security and stability improvements<br /></ul>",
       "fonte": "Steam News",
       "categoria": "Steam",
-      "data": "Mon, 23 Nov 2026 23:35:00 +0100",
+      "data": "Mon, 23 Nov 2026 14:35:00 -0800",
       "imagem": ""
     },
     {
@@ -588,6 +615,15 @@
       "imagem": ""
     },
     {
+      "titulo": "Team Fortress 2 Update Released",
+      "link": "https://store.steampowered.com/news/298873/",
+      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security and stability improvements<br /><li>Updated the Celestial Aegis, Celestia",
+      "fonte": "Steam News",
+      "categoria": "Steam",
+      "data": "Fri, 11 Dec 2026 15:29:00 -0800",
+      "imagem": ""
+    },
+    {
       "titulo": "Zelda Ocarina of Time: por 28 anos, todos entraram no castelo da mesma maneira, mas existe outro caminho",
       "link": "https://br.ign.com/the-legend-of-zelda-ocarina-of-time-2026/158869/zelda-ocarina-of-time-por-28-anos-todos-entraram-no-castelo-da-mesma-maneira-mas-existe-outro-caminh",
       "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/blob_hu7s.640.png\" vspace=\"5\" width=\"120\" />\nOcarina of Time continua a fascinar jogadores, mesmo 28 anos após seu lançamento",
@@ -658,42 +694,6 @@
       "categoria": "Geral",
       "data": "Fri, 01 Jan 2027 13:03:20 +0000",
       "imagem": "https://sm.ign.com/ign_br/screenshot/default/1200-800_em1n.jpg"
-    },
-    {
-      "titulo": "OpenAI divulga relatório completo sobre seus agentes de IA rebeldes, incluindo imagens do “casamento” deles em um videogame",
-      "link": "https://br.ign.com/tech/158841/openai-divulga-relatorio-completo-sobre-seus-agentes-de-ia-rebeldes-incluindo-imagens-do-casamento-d",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/news/o/openai-sha/openai-shares-full-report-on-its-rogue-ai-agents-including-i_7dsb.640.jpg\" vspace=\"5\" width=\"120\" />É mais bizarro do que imaginávamos\n<p>A OpenAI divulgou seu relatório completo sobre seus agentes de IA rebeldes,",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 01 Jan 2027 12:03:21 +0000",
-      "imagem": "https://sm.ign.com/ign_br/news/o/openai-sha/openai-shares-full-report-on-its-rogue-ai-agents-including-i_7dsb.jpg"
-    },
-    {
-      "titulo": "Messages Shared Between OpenAI's Rogue AI Agents",
-      "link": "https://br.ign.com/gallery/158842/messages-shared-between-openais-rogue-ai-agents",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/gallery/m/messages-s/messages-shared-between-openais-rogue-ai-agents_duzp.640.jpg\" vspace=\"5\" width=\"120\" />",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 01 Jan 2027 12:03:21 +0000",
-      "imagem": "https://sm.ign.com/ign_br/gallery/m/messages-s/messages-shared-between-openais-rogue-ai-agents_duzp.jpg"
-    },
-    {
-      "titulo": "OpenAI's Video Game Wedding",
-      "link": "https://br.ign.com/gallery/158843/openais-video-game-wedding",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/gallery/o/openais-vi/openais-video-game-wedding_db6c.640.jpg\" vspace=\"5\" width=\"120\" />",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 01 Jan 2027 12:03:21 +0000",
-      "imagem": "https://sm.ign.com/ign_br/gallery/o/openais-vi/openais-video-game-wedding_db6c.jpg"
-    },
-    {
-      "titulo": "3ª temporada de The Pitt, Minions & Monstros e mais: todas as estreias da HBO Max em janeiro de 2027",
-      "link": "https://br.ign.com/cinema-tv/158848/3a-temporada-de-the-pitt-minions-monstros-e-mais-todas-as-estreias-da-hbo-max-em-janeiro-de-2027",
-      "resumo": "<img align=\"left\" alt=\"\" hspace=\"5\" src=\"https://sm.ign.com/t/ign_br/screenshot/default/re-20261228-150219-0000_rcq6.640.png\" vspace=\"5\" width=\"120\" />Confira a lista completa das obras que chegam à plataforma de streaming\nO ano de 2027 chegou e o serviço de streaming HBO Max revelou quais títulos c",
-      "fonte": "IGN Brasil",
-      "categoria": "Geral",
-      "data": "Fri, 01 Jan 2027 12:03:19 +0000",
-      "imagem": "https://sm.ign.com/ign_br/screenshot/default/re-20261228-150219-0000_rcq6.png"
     },
     {
       "titulo": "Guide: Upcoming Nintendo Switch 2 Games & Accessories For January & February 2027",
