@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "01/01/2027 às 23:04",
+  "atualizado_em": "02/01/2027 às 04:21",
   "total": 80,
   "noticias": [
     {
@@ -31,29 +31,11 @@
     },
     {
       "titulo": "Team Fortress 2 Update Released",
-      "link": "https://store.steampowered.com/news/295560/",
-      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Fixed clients not respawning when killed<br /></ul>",
-      "fonte": "Steam News",
-      "categoria": "Steam",
-      "data": "Wed, 25 Nov 2026 18:57:00 -0800",
-      "imagem": ""
-    },
-    {
-      "titulo": "Team Fortress 2 Update Released",
-      "link": "https://store.steampowered.com/news/295555/",
-      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>For mod developers: Updated Rubikon<br /></ul>",
-      "fonte": "Steam News",
-      "categoria": "Steam",
-      "data": "Wed, 25 Nov 2026 17:09:00 -0800",
-      "imagem": ""
-    },
-    {
-      "titulo": "Team Fortress 2 Update Released",
       "link": "https://store.steampowered.com/news/300785/",
       "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Fixed some map scripts not being able to read certain player information<br /><li>",
       "fonte": "Steam News",
       "categoria": "Steam",
-      "data": "Wed, 23 Dec 2026 12:22:00 -0800",
+      "data": "Wed, 23 Dec 2026 21:22:00 +0100",
       "imagem": ""
     },
     {
@@ -120,6 +102,15 @@
       "imagem": ""
     },
     {
+      "titulo": "Team Fortress 2 Update Released",
+      "link": "https://store.steampowered.com/news/299505/",
+      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security and stability improvements<br /><li>Fixed Explosive Headshot working on i",
+      "fonte": "Steam News",
+      "categoria": "Steam",
+      "data": "Wed, 16 Dec 2026 02:39:00 +0100",
+      "imagem": ""
+    },
+    {
       "titulo": "Release Notes for 750",
       "link": "https://devforum.roblox.com/t/release-notes-for-750/5025242",
       "resumo": "<p>Hey everyone, 750 is out the door. As far as I know, this is the second-to-last release of the year, but don’t quote me on that. Any holiday traditions you’re particularly looking forward to? I’m excited to eat anywhere from 6–26 cookies, dunk some fresh bread into a bisque, and maybe even put a ",
@@ -134,7 +125,25 @@
       "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Fixed PDA and Sapper Festivizer models not drawing in the loadout screen (communit",
       "fonte": "Steam News",
       "categoria": "Steam",
-      "data": "Wed, 09 Dec 2026 14:17:00 -0800",
+      "data": "Wed, 09 Dec 2026 23:17:00 +0100",
+      "imagem": ""
+    },
+    {
+      "titulo": "Team Fortress 2 Update Released",
+      "link": "https://store.steampowered.com/news/298076/",
+      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security fixes for Mann vs. Machine<br /></ul>",
+      "fonte": "Steam News",
+      "categoria": "Steam",
+      "data": "Wed, 09 Dec 2026 01:34:00 +0100",
+      "imagem": ""
+    },
+    {
+      "titulo": "Team Fortress 2 Update Released",
+      "link": "https://store.steampowered.com/news/297840/",
+      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><br /><br /><b>Happy Smissmas 2026!</b><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>All players who play TF2 during the e",
+      "fonte": "Steam News",
+      "categoria": "Steam",
+      "data": "Wed, 09 Dec 2026 00:35:00 +0100",
       "imagem": ""
     },
     {
@@ -219,39 +228,12 @@
       "imagem": ""
     },
     {
-      "titulo": "Team Fortress 2 Update Released",
-      "link": "https://store.steampowered.com/news/299505/",
-      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security and stability improvements<br /><li>Fixed Explosive Headshot working on i",
-      "fonte": "Steam News",
-      "categoria": "Steam",
-      "data": "Tue, 15 Dec 2026 17:39:00 -0800",
-      "imagem": ""
-    },
-    {
       "titulo": "Release Notes for 747",
       "link": "https://devforum.roblox.com/t/release-notes-for-747/4985911",
       "resumo": "<p>Hey creators! Studio 747 has landed… no pun intended related to the long-running 747 aircraft.</p>\n<p>Here’s the details…</p>\n<aside class=\"onebox allowlistedgeneric\">\n  <header class=\"source\">\n      <img alt=\"\" class=\"site-icon\" height=\"48\" src=\"https://devforum-uploads.s3.dualstack.us-east-2.am",
       "fonte": "Roblox - Atualizações",
       "categoria": "Roblox",
       "data": "Tue, 10 Nov 2026 18:52:46 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "Team Fortress 2 Update Released",
-      "link": "https://store.steampowered.com/news/298076/",
-      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security fixes for Mann vs. Machine<br /></ul>",
-      "fonte": "Steam News",
-      "categoria": "Steam",
-      "data": "Tue, 08 Dec 2026 16:34:00 -0800",
-      "imagem": ""
-    },
-    {
-      "titulo": "Team Fortress 2 Update Released",
-      "link": "https://store.steampowered.com/news/297840/",
-      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><br /><br /><b>Happy Smissmas 2026!</b><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>All players who play TF2 during the e",
-      "fonte": "Steam News",
-      "categoria": "Steam",
-      "data": "Tue, 08 Dec 2026 15:35:00 -0800",
       "imagem": ""
     },
     {
@@ -300,31 +282,22 @@
       "imagem": "https://images.nintendolife.com/07b6df2b1766d/large.jpg"
     },
     {
-      "titulo": "Opinion: I've Had Enough, I'm Binning The Backlog In 2027",
-      "link": "https://www.nintendolife.com/features/opinion-ive-had-enough-im-binning-the-backlog-in-2027",
-      "resumo": "<p><strong>Breaking one's backlog.</strong></p><p>With just over 24 hours left in the year, I rolled credits on <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/legend-of-zelda-ocarina-of-time\">Ocarina of Time</a>. The Switch 2 remake is a game I didn’t <em>need</em> to play, because I’",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Thu, 31 Dec 2026 12:00:00 GMT",
-      "imagem": "https://images.nintendolife.com/6bed13528b039/large.jpg"
+      "titulo": "Team Fortress 2 Update Released",
+      "link": "https://store.steampowered.com/news/295560/",
+      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Fixed clients not respawning when killed<br /></ul>",
+      "fonte": "Steam News",
+      "categoria": "Steam",
+      "data": "Thu, 26 Nov 2026 03:57:00 +0100",
+      "imagem": ""
     },
     {
-      "titulo": "Final Fantasy VII Nearly Got A Remake Years Before Trilogy",
-      "link": "https://www.nintendolife.com/news/2026/12/final-fantasy-vii-nearly-got-a-remake-years-before-trilogy",
-      "resumo": "<p><strong>\"At that time I was the only person working on its scenario\".</strong></p><p>Seven years after it began, the <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/final-fantasy-vii-remake-intergrade\">Final Fantasy VII Remake</a> trilogy concludes in 2027 with <a href=\"https://www.",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Thu, 31 Dec 2026 11:30:00 GMT",
-      "imagem": "https://images.nintendolife.com/00794e608ef41/large.jpg"
-    },
-    {
-      "titulo": "Sonic Racing: CrossWorlds Balance Update Announced For January",
-      "link": "https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-balance-update-announced-for-january",
-      "resumo": "<p><strong>\"We received a wide range of feedback from players\".</strong></p><p></p><p><a href=\"https://www.nintendolife.com/games/nintendo-switch/sonic_racing_crossworlds\">Sonic Racing: CrossWorlds</a> has been a fun ride so far, but on the competitive front recently there has been some feedback fro",
-      "fonte": "Nintendo Life",
-      "categoria": "Nintendo",
-      "data": "Thu, 31 Dec 2026 03:00:00 GMT",
-      "imagem": "https://images.nintendolife.com/258067e321b4c/large.jpg"
+      "titulo": "Team Fortress 2 Update Released",
+      "link": "https://store.steampowered.com/news/295555/",
+      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>For mod developers: Updated Rubikon<br /></ul>",
+      "fonte": "Steam News",
+      "categoria": "Steam",
+      "data": "Thu, 26 Nov 2026 02:09:00 +0100",
+      "imagem": ""
     },
     {
       "titulo": "Mysterious Mages Join Starward and Nanoha EXGV Collaboration Begins Today",
@@ -386,7 +359,7 @@
       "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Fixed the Adjust Unusual slider also affecting the smoke effect for cosmetics<br /",
       "fonte": "Steam News",
       "categoria": "Steam",
-      "data": "Thu, 10 Dec 2026 14:49:00 -0800",
+      "data": "Thu, 10 Dec 2026 23:49:00 +0100",
       "imagem": ""
     },
     {
@@ -406,6 +379,42 @@
       "categoria": "Roblox",
       "data": "Thu, 05 Nov 2026 17:04:28 +0000",
       "imagem": ""
+    },
+    {
+      "titulo": "Team Fortress 2 Update Released",
+      "link": "https://store.steampowered.com/news/298873/",
+      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security and stability improvements<br /><li>Updated the Celestial Aegis, Celestia",
+      "fonte": "Steam News",
+      "categoria": "Steam",
+      "data": "Sat, 12 Dec 2026 00:29:00 +0100",
+      "imagem": ""
+    },
+    {
+      "titulo": "Video: Melty Blood: Twi-Lumina Official Opening Animation Unveiled",
+      "link": "https://www.nintendolife.com/news/2027/01/video-melty-blood-twi-lumina-official-opening-animation-unveiled",
+      "resumo": "<p><strong>Fighting back this April.</strong></p><p>The upcoming 2D fighter <strong><a href=\"https://www.nintendolife.com/games/nintendo-switch-2/melty-blood-twi-lumina\">Melty Blood: Twi-Lumina</a></strong> is on its way to the Switch 1 &amp; 2 this April, and to prepare fans for the next battle, th",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Sat, 02 Jan 2027 02:00:00 GMT",
+      "imagem": "https://images.nintendolife.com/74b70d2cb9d49/large.jpg"
+    },
+    {
+      "titulo": "Switch 1 & 2 F2P 'The New Denpa Men' Is Getting An Offline Version",
+      "link": "https://www.nintendolife.com/news/2027/01/switch-1-and-2-f2p-the-new-denpa-men-is-getting-an-offline-version",
+      "resumo": "<p><strong>Services ended last month.</strong></p><p>Last year, the free-to-play title <a href=\"https://www.nintendolife.com/games/nintendo-switch-2/new-denpa-men\">The New Denpa Men</a> got a Switch 2 version, and this was followed by the news in December that its online service would be ending.</p>",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Sat, 02 Jan 2027 01:00:00 GMT",
+      "imagem": "https://images.nintendolife.com/3b784f0dc53d7/large.jpg"
+    },
+    {
+      "titulo": "Rumour: Another LEGO 'Smart Play' Pokémon Set Might Have Been Leaked",
+      "link": "https://www.nintendolife.com/news/2027/01/rumour-another-lego-smart-play-pokemon-set-might-have-been-leaked",
+      "resumo": "<p><strong>Update: Three more sets listed.</strong></p><p><strong>:</strong></p><p>LEGO and The Pokémon Company have already confirmed more \"Smart Play\" Pokémon sets will be arriving in 2027, and to add to this, it looks like another one might have been leaked.</p><p>Read the <a href=\"https://www.ni",
+      "fonte": "Nintendo Life",
+      "categoria": "Nintendo",
+      "data": "Sat, 02 Jan 2027 00:00:00 GMT",
+      "imagem": "https://images.nintendolife.com/ed2459be60087/large.jpg"
     },
     {
       "titulo": "The Elder Scrolls: A Legacy of Innovation",
@@ -431,7 +440,7 @@
       "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security and stability improvements<br /></ul>",
       "fonte": "Steam News",
       "categoria": "Steam",
-      "data": "Mon, 23 Nov 2026 14:35:00 -0800",
+      "data": "Mon, 23 Nov 2026 23:35:00 +0100",
       "imagem": ""
     },
     {
@@ -576,15 +585,6 @@
       "fonte": "PlayStation Blog",
       "categoria": "PlayStation",
       "data": "Fri, 18 Dec 2026 18:00:35 +0000",
-      "imagem": ""
-    },
-    {
-      "titulo": "Team Fortress 2 Update Released",
-      "link": "https://store.steampowered.com/news/298873/",
-      "resumo": "An update to Team Fortress 2 has been released. The update will be applied automatically when you restart Team Fortress 2. The major changes include:<br /><br /><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\"><li>Security and stability improvements<br /><li>Updated the Celestial Aegis, Celestia",
-      "fonte": "Steam News",
-      "categoria": "Steam",
-      "data": "Fri, 11 Dec 2026 15:29:00 -0800",
       "imagem": ""
     },
     {
